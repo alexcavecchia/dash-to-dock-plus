@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg11300"
+   width="128"
+   height="128"
+   style="enable-background:new"
+   version="1.0"
+   viewBox="0 0 128 128"
+   sodipodi:docname="preferences-system-windows.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1014"
+     id="namedview34"
+     showgrid="false"
+     inkscape:snap-global="false"
+     inkscape:zoom="4.0078125"
+     inkscape:cx="77.224172"
+     inkscape:cy="64"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg11300"
+     inkscape:document-rotation="0"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <title
+     id="title4162">Adwaita Icon Template</title>
+  <defs
+     id="defs3">
+    <linearGradient
+       id="linearGradient1697">
+      <stop
+         id="stop1685"
+         style="stop-color:#deddda"
+         offset="0" />
+      <stop
+         id="stop1687"
+         style="stop-color:#eeeeec"
+         offset=".045455" />
+      <stop
+         id="stop1689"
+         style="stop-color:#deddda"
+         offset=".090909" />
+      <stop
+         id="stop1691"
+         style="stop-color:#deddda"
+         offset=".90909" />
+      <stop
+         id="stop1693"
+         style="stop-color:#eeeeec"
+         offset=".95455" />
+      <stop
+         id="stop1695"
+         style="stop-color:#c0bfbc"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1049"
+       x1="20"
+       x2="108"
+       y1="238"
+       y2="238"
+       gradientUnits="userSpaceOnUse"
+       xlink:href="#linearGradient1697" />
+    <linearGradient
+       id="linearGradient1185"
+       x1="50"
+       x2="74"
+       y1="238"
+       y2="238"
+       gradientTransform="translate(2,-22)"
+       gradientUnits="userSpaceOnUse"
+       xlink:href="#linearGradient1697" />
+    <linearGradient
+       id="linearGradient1348"
+       x1="65"
+       x2="65"
+       y1="204"
+       y2="200"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         id="stop1241"
+         style="stop-color:#9a9996"
+         offset="0" />
+      <stop
+         id="stop1243"
+         style="stop-color:#c0bfbc"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3909">
+      <stop
+         id="stop3911"
+         offset="0"
+         style="stop-color:#eeeeec;stop-opacity:1" />
+      <stop
+         style="stop-color:#e1e4de;stop-opacity:1"
+         offset="0.63548738"
+         id="stop5268" />
+      <stop
+         id="stop3913"
+         offset="1"
+         style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3957">
+      <stop
+         style="stop-color:#d3d7cf;stop-opacity:1"
+         offset="0"
+         id="stop3959" />
+      <stop
+         id="stop3965"
+         offset="0.5"
+         style="stop-color:#babdb6;stop-opacity:1" />
+      <stop
+         style="stop-color:#d3d7cf;stop-opacity:1"
+         offset="1"
+         id="stop3961" />
+    </linearGradient>
+    <filter
+       id="C"
+       color-interpolation-filters="sRGB"
+       x="0"
+       y="0"
+       width="1"
+       height="1.0044444">
+      <feFlood
+         flood-opacity=".2"
+         flood-color="#000"
+         result="flood"
+         id="feFlood186" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite188" />
+      <feGaussianBlur
+         in="composite1"
+         result="blur"
+         id="feGaussianBlur190" />
+      <feOffset
+         dy="3"
+         result="offset"
+         id="feOffset192" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         result="composite2"
+         id="feComposite194" />
+    </filter>
+    <filter
+       id="C-3"
+       color-interpolation-filters="sRGB"
+       x="0"
+       y="0"
+       width="1"
+       height="1.0574609">
+      <feFlood
+         flood-opacity=".2"
+         flood-color="#000"
+         result="flood"
+         id="feFlood186-6" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite188-7" />
+      <feGaussianBlur
+         in="composite1"
+         result="blur"
+         id="feGaussianBlur190-5" />
+      <feOffset
+         dy="3"
+         result="offset"
+         id="feOffset192-3" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         result="composite2"
+         id="feComposite194-5" />
+    </filter>
+    <filter
+       id="C-3-7"
+       color-interpolation-filters="sRGB"
+       x="0"
+       y="0"
+       width="1"
+       height="1.0044444">
+      <feFlood
+         flood-opacity=".2"
+         flood-color="#000"
+         result="flood"
+         id="feFlood186-6-0" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite188-7-9" />
+      <feGaussianBlur
+         in="composite1"
+         result="blur"
+         id="feGaussianBlur190-5-3" />
+      <feOffset
+         dy="3"
+         result="offset"
+         id="feOffset192-3-6" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         result="composite2"
+         id="feComposite194-5-0" />
+    </filter>
+    <filter
+       id="C-3-79"
+       color-interpolation-filters="sRGB"
+       x="0"
+       y="0"
+       width="1"
+       height="1.0574609">
+      <feFlood
+         flood-opacity=".2"
+         flood-color="#000"
+         result="flood"
+         id="feFlood186-6-2" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite188-7-0" />
+      <feGaussianBlur
+         in="composite1"
+         result="blur"
+         id="feGaussianBlur190-5-2" />
+      <feOffset
+         dy="3"
+         result="offset"
+         id="feOffset192-3-3" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         result="composite2"
+         id="feComposite194-5-7" />
+    </filter>
+  </defs>
+  <metadata
+     id="metadata4">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>GNOME Design Team</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:source />
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+        <dc:title>Adwaita Icon Template</dc:title>
+        <dc:subject>
+          <rdf:Bag />
+        </dc:subject>
+        <dc:date />
+        <dc:rights>
+          <cc:Agent>
+            <dc:title />
+          </cc:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <cc:Agent>
+            <dc:title />
+          </cc:Agent>
+        </dc:publisher>
+        <dc:identifier />
+        <dc:relation />
+        <dc:language />
+        <dc:coverage />
+        <dc:description />
+        <dc:contributor>
+          <cc:Agent>
+            <dc:title />
+          </cc:Agent>
+        </dc:contributor>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <path
+     style="fill:#f6f5f4;fill-opacity:1;stroke:none;stroke-width:4.33389;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3-79)"
+     d="m 141,90 h 83 a 16,16 45 0 1 16,16 v 103 a 16,16 135 0 1 -16,16 H 141 A 16,16 45 0 1 125,209 V 106 a 16,16 135 0 1 16,-16 z"
+     id="path229-2-9"
+     transform="matrix(0.57390922,0,0,0.50950698,-17.994012,-36.452664)" />
+  <path
+     style="fill:#c0bfbc;fill-opacity:1;stroke:none;stroke-width:2.20671;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3-79)"
+     d="m 141,92 h 83 a 16,16 45 0 1 16,16 v 19 H 125 v -19 a 16,16 135 0 1 16,-16 z"
+     id="path231-9-2"
+     transform="matrix(0.57390922,0,0,0.50950698,-17.994012,-36.452664)" />
+  <path
+     style="fill:#deddda;fill-opacity:1;stroke:none;stroke-width:2.20671;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3-79)"
+     d="m 141,90 h 83 a 16,16 45 0 1 16,16 v 19 H 125 v -19 a 16,16 135 0 1 16,-16 z"
+     id="path233-1-2"
+     transform="matrix(0.57390922,0,0,0.50950698,-17.994012,-36.452664)" />
+  <path
+     style="line-height:normal;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;isolation:auto;mix-blend-mode:normal;solid-color:#000000;solid-opacity:1;stroke-width:0.200796;filter:url(#C-3-79)"
+     d="m 215.98,102.28 a 1.205,1.205 0 0 0 -0.848,0.352 1.205,1.205 0 0 0 0,1.704 l 3.164,3.164 -3.164,3.164 a 1.205,1.205 0 0 0 0,1.704 1.205,1.205 0 0 0 1.704,0 l 3.164,-3.164 3.164,3.164 a 1.205,1.205 0 0 0 1.704,0 1.205,1.205 0 0 0 0,-1.704 l -3.164,-3.164 3.164,-3.164 a 1.205,1.205 0 0 0 0,-1.704 1.205,1.205 0 0 0 -0.857,-0.353 1.205,1.205 0 0 0 -0.847,0.353 l -3.164,3.164 -3.164,-3.164 a 1.205,1.205 0 0 0 -0.857,-0.353 z"
+     color="#000000"
+     font-weight="400"
+     font-family="sans-serif"
+     overflow="visible"
+     fill="#77767b"
+     id="path235-2-8"
+     transform="matrix(0.57390922,0,0,0.50950698,-17.994012,-36.452664)" />
+  <path
+     style="fill:#f6f5f4;fill-opacity:1;stroke:none;stroke-width:4.33389;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3)"
+     d="m 141,90 h 83 a 16,16 45 0 1 16,16 v 103 a 16,16 135 0 1 -16,16 H 141 A 16,16 45 0 1 125,209 V 106 a 16,16 135 0 1 16,-16 z"
+     id="path229-2"
+     transform="matrix(0.57390922,0,0,0.50950698,-64.075877,6.7477197)" />
+  <path
+     style="fill:#c0bfbc;fill-opacity:1;stroke:none;stroke-width:2.20671;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3)"
+     d="m 141,92 h 83 a 16,16 45 0 1 16,16 v 19 H 125 v -19 a 16,16 135 0 1 16,-16 z"
+     id="path231-9"
+     transform="matrix(0.57390922,0,0,0.50950698,-64.075877,6.7477197)" />
+  <path
+     style="fill:#deddda;fill-opacity:1;stroke:none;stroke-width:2.20671;stroke-linecap:square;stroke-linejoin:round;stroke-dashoffset:26.4;filter:url(#C-3)"
+     d="m 141,90 h 83 a 16,16 45 0 1 16,16 v 19 H 125 v -19 a 16,16 135 0 1 16,-16 z"
+     id="path233-1"
+     transform="matrix(0.57390922,0,0,0.50950698,-64.075877,6.7477197)" />
+  <path
+     style="line-height:normal;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;isolation:auto;mix-blend-mode:normal;solid-color:#000000;solid-opacity:1;stroke-width:0.200796;filter:url(#C-3)"
+     d="m 215.98,102.28 a 1.205,1.205 0 0 0 -0.848,0.352 1.205,1.205 0 0 0 0,1.704 l 3.164,3.164 -3.164,3.164 a 1.205,1.205 0 0 0 0,1.704 1.205,1.205 0 0 0 1.704,0 l 3.164,-3.164 3.164,3.164 a 1.205,1.205 0 0 0 1.704,0 1.205,1.205 0 0 0 0,-1.704 l -3.164,-3.164 3.164,-3.164 a 1.205,1.205 0 0 0 0,-1.704 1.205,1.205 0 0 0 -0.857,-0.353 1.205,1.205 0 0 0 -0.847,0.353 l -3.164,3.164 -3.164,-3.164 a 1.205,1.205 0 0 0 -0.857,-0.353 z"
+     color="#000000"
+     font-weight="400"
+     font-family="sans-serif"
+     overflow="visible"
+     fill="#77767b"
+     id="path235-2"
+     transform="matrix(0.57390922,0,0,0.50950698,-64.075877,6.7477197)" />
+</svg>
