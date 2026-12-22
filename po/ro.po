@@ -1,0 +1,877 @@
+# Romanian translation for Dash To Dock Plus.
+# Copyright (C) 2026
+# This file is distributed under the same license as the PACKAGE package.
+# Rajat Jain <rajatjain01970@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2026-03-21 16:50+0530\n"
+"Last-Translator: Rajat Jain <rajatjain01970@gmail.com>\n"
+"Language-Team: Romanian\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Monitorul principal: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Monitor secundar "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Dreapta"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Stânga"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Personalizarea ascunderii automate inteligente"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Restabilire la valorile implicite"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Urmează GNOME setarea de comutare a aplicației din Multitasking."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Afișează dock-ul și numerele aplicațiilor"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Personalizarea comportamentului la clic mijlociu"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Personalizarea indicatorilor de rulare"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Personalizarea opacității"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dock"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Anulează fixarea"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Fixează în Dock"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s se actualizează, încercați din nou mai târziu"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s se actualizează…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Toate ferestrele"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Fereastră nouă"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Lansează folosind placa grafică integrată"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Lansează folosind placa grafică dedicată"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Detalii aplicație"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Închide"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Închide %d fereastră"
+msgstr[1] "Închide %d ferestre"
+msgstr[2] "Închide %d de ferestre"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Setări"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, are nevoie de atenție"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d notificare necitită"
+msgstr[1] "%s, %d notificări necitite"
+msgstr[2] "%s, %d notificări necitite"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% complet"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Montează"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Demontează"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Ejectează"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Montarea “%s” a eșuat"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Demontarea “%s” a eșuat"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Ejectarea “%s” a eșuat"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Operațiunea de montare este deja în curs"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Operațiunea de demontare este deja în curs"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Operațiunea de ejectare este deja în curs"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Arată Desktop"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Restaurați Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Coș de gunoi"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Golește coșul de gunoi"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Lansarea “%s” a eșuat"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Player media"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Titlu necunoscut"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Anterior"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Pauză"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Următorul"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Caută"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Redă"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Când este setat pe Minimizare, dublu clic minimizează toate ferestrele "
+"aplicației."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Acțiune Shift+Clic"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Ridică fereastra"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimizează fereastra"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Lansează o instanță nouă"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Ciclare prin ferestre"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimizare sau prezentare generală"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Afișează previzualizările ferestrelor"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimizare sau afișare previzualizări"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Focalizare sau afișare previzualizări"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Focalizare sau răspândire aplicație"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Focalizare, minimizare sau afișare previzualizări"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Focalizare, minimizare sau răspândire aplicație"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Comportament pentru clic mijlociu."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Acțiune clic mijlociu"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Comportament pentru Shift+Clic mijlociu."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Acțiune Shift+Clic mijlociu"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Activează elemente lucioase retroiluminate în stil Unity7"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Aplică efect lucios."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Folosește culoarea dominantă"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Personalizează stilul indicatorului"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Culoare"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Culoarea marginii"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Lățimea marginii"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Afișează dock-ul pe"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Afișează pe toate monitoarele"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Poziție pe ecran"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Jos"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Sus"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Ascunde dock-ul când obstrucționează o fereastră a aplicației curente. Sunt "
+"disponibile setări mai detaliate."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Ascundere automată inteligentă"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Limita dimensiunii dock-ului"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Mod panou: extindere până la marginea ecranului"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Plasează pictogramele în centru"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Limita dimensiunii pictogramelor"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr ""
+"Dimensiune fixă a pictogramelor: derulați pentru a vedea celelalte "
+"pictograme"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Scala dimensiunii previzualizării"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Poziție și dimensiune"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Afișează aplicațiile fixate"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Afișează aplicațiile în execuție"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Izolează spațiile de lucru"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Afișează ferestrele urgente indiferent de spațiul de lucru curent"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Izolează monitoarele"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Păstrează aplicația focalizată întotdeauna vizibilă în dash"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Dacă este dezactivat, aceste setări sunt accesibile din gnome-tweak-tool sau"
+" de pe site-ul extensiei."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Afișează pictograma <i>Aplicații</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Mută la începutul dock-ului"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animează <i>Afișare Aplicații</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Plasează <i>Afișare Aplicații</i> la marginea dock-ului când se folosește "
+"modul panou"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Afișează coșul de gunoi"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Lansator player media"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Alegeți dacă lansatorul playerului media este afișat ca pătrat, cerc sau "
+"dezactivat."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Arată pătrat"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Afișează rotund"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Dezactivați"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignora playerele video"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorați browserele"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Afișează volumele și dispozitivele"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Doar dacă sunt montate"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Include volumele de rețea"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr ""
+"Izolează volumele, dispozitivele și ferestrele coșului de gunoi de managerul"
+" de fișiere"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Agită aplicațiile urgente"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Comportamentul de hover"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr ""
+"Alegeți ce să afișați când treceți cu mouse-ul pe pictograma unei aplicații."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Afișează și previzualizarea"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Afișați numai sfatul explicativ al aplicației"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Nu arăta nimic"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Afișează emblemele pictogramelor"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Când este activat, pictogramele aplicațiilor vor afișa contoare de "
+"notificări și bare de progres (dacă se folosește API-ul Unity)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Afișează numărul de notificări necitite"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Contorul furnizat de aplicație înlocuiește contorul de notificări"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Lansatoare"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Activează Super+(0-9) ca scurtături pentru activarea aplicațiilor. Poate fi "
+"folosit și împreună cu Shift și Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Folosește scurtături de tastatură pentru a activa aplicațiile"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Comportament la clic pe pictograma unei aplicații în execuție."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Acțiune clic"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimizare"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Comportament la derulare pe pictograma unei aplicații."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Acțiune derulare"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr ""
+"Nu va funcționa peste pictograme deoarece „Dimensiunea fixă ​​a pictogramei”"
+" este activată."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Nu face nimic"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Comută spațiul de lucru"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Comportament"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Economisește spațiu reducând spațierea interioară și raza marginii."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Micșorează dash-ul"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Forțează colțuri drepte"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Afișează prezentarea generală la pornire"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Câteva personalizări menite să integreze dock-ul cu tema GNOME implicită. "
+"Alternativ, pot fi activate opțiuni specifice mai jos."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Folosește tema încorporată"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Personalizează indicatorii contoarelor de ferestre"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Implicit"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Puncte"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Pătrate"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Liniuțe"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Segmentat"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Solid"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Binar"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Punct"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Setează culoarea de fundal pentru dash."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Personalizează culoarea dash-ului"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Ajustează opacitatea fundalului dash-ului."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Fix"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dinamic"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Opacitate"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Estompați conținutul din spatele dock-ului, butoanelor de andocare, "
+"previzualizărilor ferestrelor și ferestrelor pop-up. Disponibil începând cu "
+"GNOME Shell 51."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Efect de estompare (GNOME 51 și mai târziu)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Aspect"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "versiunea: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Mută dash-ul din prezentarea generală, transformându-l într-un dock"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Creat de"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Pagină web"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Acest program este furnizat FĂRĂ ABSOLUT NICIO GARANȚIE.\n"
+"Consultați <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">Licența Publică Generală GNU, versiunea 2 sau ulterioară</a> pentru detalii.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Despre"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Personalizează valorile minime și maxime ale opacității"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Opacitate minimă"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Opacitate maximă"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Suprapunere numere"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Afișează temporar numerele aplicațiilor peste pictograme, corespunzător "
+"scurtăturii."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Afișează dock-ul dacă este ascuns"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Dacă se folosește ascunderea automată, dock-ul va apărea pentru scurt timp "
+"la activarea scurtăturii."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Scurtătură pentru opțiunile de mai sus"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Sintaxă: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Timp de ascundere (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Afișează dock-ul prin trecerea cursorului peste marginea ecranului."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Ascundere automată"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Împinge pentru a afișa: necesită presiune pentru a afișa dock-ul"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Activează în modul ecran complet"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Afișează dock-ul pentru notificări urgente"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Afișează dock-ul când nu obstrucționează ferestrele aplicațiilor."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Evită ferestrele"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Toate ferestrele"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Doar ferestrele aplicației focalizate"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Doar ferestrele maximizate"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Întotdeauna deasupra"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Durata animației (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Timp de afișare (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Pragul de presiune"
+
+#~ msgid "Dash"
+#~ msgstr "Dash"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Afișează previzualizările ferestrelor deschise"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Afișează aplicațiile favorite"
+
+#~ msgid "Adaptive"
+#~ msgstr "Adaptiv"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "Afișează un punct pentru fiecare fereastră a aplicației."
+
+#~ msgid "0.000"
+#~ msgstr "0.000"

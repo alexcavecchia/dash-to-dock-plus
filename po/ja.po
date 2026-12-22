@@ -1,0 +1,850 @@
+# Dash To Dock Plus master ja.po
+# Copyright (C) 2013-2017, 2019-2020 THE dash-to-dock-plus'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the dash-to-dock-plus package.
+# Jiro Matsuzawa <jmatsuzawa@gnome.org>, 2013.
+# Debonne Hooties <debonne.hooties@gmail.com>, 2014-2017.
+# sicklylife <translation@sicklylife.jp>, 2019-2020.
+# Ryo Nakano <ryonakaknock3@gmail.com>, 2019.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dash-to-dock-plus master\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2020-06-15 07:30+0900\n"
+"Last-Translator: sicklylife <translation@sicklylife.jp>\n"
+"Language-Team: Japanese <>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "プライマリモニター: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "セカンダリーモニター"
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "右"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "左"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "インテリジェント表示の設定"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "既定値にリセット"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "GNOME マルチタスクのアプリケーション切り替え設定に従います。"
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "ドック表示とアプリケーション番号"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "中ボタンクリック時のアクション"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "インジケーターの表示設定"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "不透明度の調整"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "ドック"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "固定を解除"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "ドックに固定"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s が更新中です。後でもう一度お試しください"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s 更新中…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "ウィンドウプレビューの表示"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "新しいウィンドウ"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "統合グラフィックカードを使用して起動する"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "ディスクリートグラフィックカードを使用して起動する"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "アプリの詳細"
+
+# ここの翻訳は GNOME Shell の訳が優先される様子
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "終了"
+
+# ここの「Quit」は GNOME Shell の訳に合わせた方が良さげ
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "%d Windows を終了します"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "設定"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s、注意が必要です"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s、%d の未読通知"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s、%d%% 完了"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "マウント"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "アンマウント"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "取り出す"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "「%s」のマウントに失敗しました"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "「%s」のアンマウントに失敗しました"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "「%s」の取り出しに失敗しました"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "マウント操作はすでに進行中です"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "アンマウント操作はすでに進行中です"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "取り出し操作はすでに進行中です"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "デスクトップを表示"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Windowsを復元する"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "ゴミ箱"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "ゴミ箱を空にする"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "「%s」の起動に失敗しました"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "メディアプレーヤー"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "タイトル不明"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "前へ"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "一時停止"
+
+#: media.js:2524
+msgid "Next"
+msgstr "次へ"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "シーク"
+
+#: media.js:2662
+msgid "Play"
+msgstr "再生"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr "[ウィンドウの最小化] に設定したときは、アイコンをダブルクリックするとそのアプリケーションのウィンドウをすべて最小化します。"
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift + クリック時のアクション"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "ウィンドウの再表示"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "ウィンドウの最小化"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "新しいウィンドウを開く"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "ウィンドウの切り替え"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "ウィンドウの最小化またはオーバービュー"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "ウィンドウのプレビュー表示"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "ウィンドウの最小化またはプレビュー表示"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "フォーカスまたはプレビュー表示"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "フォーカスまたはアプリを展開"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "フォーカス、最小化、またはプレビューの表示"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "集中、最小化、またはアプリの拡散"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "中ボタンをクリックしたときの動作を設定します。"
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "中ボタンクリック時のアクション"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Shift を押しながら中ボタンをクリックしたときの動作を設定します。"
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift + 中ボタンクリック時のアクション"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Unity7 のような色付きのアイテム背景"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "光沢効果を適用します。"
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "ドミナントカラーを使用"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "表示スタイルの設定"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "ボディ色"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "縁取り色"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "縁取り幅"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "ドックを表示するモニター"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "すべてのモニターで表示"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "表示位置"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "下"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "上"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr "開いているウィンドウの邪魔にならないようドックの表示/非表示を自動的に切り替えます。より洗練された表示設定も可能です。"
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "インテリジェント表示"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "ドックサイズの上限"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "パネルモード (画面の端までドックを拡張)"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "アイコンを中央に配置"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "アイコンサイズの上限"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "アイコンサイズの固定 (隠れたアイコンはスクロールで表示)"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "プレビューのサイズスケール"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "位置とサイズ"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "固定されたアプリケーションを表示する"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "実行中アプリケーションの表示"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "現在のワークスペースのみ表示"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "現在のワークスペースに関係なく緊急ウィンドウを表示する"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "現在のモニターのみ表示"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "フォーカスされたアプリケーションをダッシュ​​内に常に表示しておく"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr "オフにしたときは gnome-tweak-tool または拡張機能ウェブサイトを経由してこの設定ダイアログにアクセスします。"
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "[アプリケーションを表示する] アイコンの表示"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "ドックの先頭に移動"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "アニメーションしながらアプリケーション一覧を表示"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "パネル モードを使用する場合は、<i>アプリケーションの表示</i> をドックの端に配置します"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "ゴミ箱を表示"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "メディアプレーヤーランチャー"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr "メディア プレーヤー ランチャーを四角形で表示するか、円形で表示するか、無効にするかを選択します。"
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "正方形を表示"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "丸を表示"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "無効にする"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "ビデオプレーヤーを無視する"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "ブラウザを無視する"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "ボリュームとデバイスを表示する"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "装着されている場合のみ"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "ネットワークボリュームを含める"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "ボリューム、デバイス、ゴミ箱ウィンドウをファイルマネージャーから隔離します"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "緊急アプリケーションを Wiggle"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "ホバー動作"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "アプリケーションアイコンにカーソルを置いたときに表示する内容を選択します。"
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "プレビューも表示"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "アプリケーションのツールチップのみを表示"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "何も表示しない"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "アイコンのエンブレムを表示"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr "有効にすると、アプリケーション アイコンに通知カウンターと進行状況バーが表示されます (Unity API が使用されている場合)。"
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "未読の通知の数を表示する"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "アプリケーションが提供するカウンターが通知カウンターをオーバーライドする"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "ランチャー"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Super キーと番号 (0-9) を同時に押すことでアプリケーションのアクティブ化を可能にします。\n"
+"Shift キーまたは Ctrl キーを Super キーとともに押しても機能します。"
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "アプリのアクティブ化にキーボードショートカットを使用"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "実行中アプリケーションのアイコンをクリックしたときの動作を設定します。"
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "クリック時のアクション"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "ウィンドウの最小化"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "実行中アプリケーションのアイコン上でスクロールしたときの動作を設定します。"
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "スクロール時のアクション"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "「固定アイコンサイズ」が有効になっているため、アイコン上では機能しません。"
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "何もしない"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "ワークスペースの切り替え"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "動作"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "境界線の太さとパディングを減らして表示域を小さくします。"
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Dash の縮小表示"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "角を丸めない"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "起動時に概要を表示する"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"この設定がオンのときは、お使いの GNOME テーマとの調和を図るためカスタマイズは無効になります。オフのときには以下のカスタマイズが可能です。"
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "ビルトインテーマの使用"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "ウィンドウ数インジケーターの設定"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "デフォルト"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "ドット"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "正方形"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "ダッシュ"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "セグメント化された"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "固体"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "バイナリ"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "ドット"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Dash の背景色を設定します"
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Dash 背景色の設定"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Dash 背景の不透明度を調整します。"
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "固定"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "動的"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "不透明度"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"ドック、ドック ボタン、ウィンドウ プレビュー、ポップアップの背後にあるコンテンツをぼかします。 GNOME シェル 51 以降から利用可能です。"
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "ぼかし効果（GNOME 51以降）"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "外観"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "バージョン: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Dash をドック化してアクティビティ画面以外でも Dash 操作を可能にします。"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "作者:"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "ウェブページ"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">このプログラムに<b>保証は一切ありません</b>。\n"
+"詳しくは <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU 一般公衆ライセンス (GPL) バージョン 2</a> またはそれ以降のバージョンをご覧ください。</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "情報"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "不透明度の最小値と最大値の設定"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "最小不透明度"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "最大不透明度"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "番号の表示"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "ショートカットキーが押されたときに、アイコン上にアプリケーション番号を一時的に表示します。"
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "ドックが非表示なら一時的に表示"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr "ドックが表示されていない状態のとき、ショーカットキーで一時的にドックを表示します。"
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "上記設定のためのショートカットキー"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "表記法: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "非表示までのタイムアウト (秒)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "ドックを表示したいとき、ポインターを画面端に移動するとドックが表示されます。"
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "オンデマンド表示"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "押し込んで表示 (画面外にポインターを移動するようにマウスを動かして表示)"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "フルスクリーンモード時でも表示"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "緊急通知用にドックを表示"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "ドックを常に表示しますが、アプリケーションウィンドウと重なるときは表示しません。"
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "ウィンドウ重なり防止"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "すべてのウィンドウが対象"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "フォーカスされたアプリケーションのウィンドウが対象"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "最大化されたウィンドウが対象"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "常にトップにある"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "アニメーション表示時間 (秒)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "表示までのタイムアウト (秒)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "押し込み量 (ピクセル)"
+
+#~ msgid "Remove from Favorites"
+#~ msgstr "お気に入りから削除"
+
+#~ msgid "Add to Favorites"
+#~ msgstr "お気に入りに追加"
+
+#~ msgid "Dash"
+#~ msgstr "Dash"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "お気に入りアプリケーションの表示"
+
+#~ msgid "Show open windows previews"
+#~ msgstr "ウィンドウのプレビューを右クリックで表示可能にする"

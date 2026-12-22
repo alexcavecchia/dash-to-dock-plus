@@ -1,0 +1,962 @@
+# Belarusian translation for dash-to-dock-plus GNOME Shell extension
+# Łasačka <saikinmirai@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dash-to-dock-plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2025-10-15 12:42+0300\n"
+"Last-Translator: Łasačka <saikinmirai@gmail.com>\n"
+"Language-Team: Belarusian\n"
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Gtranslator 49.0\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Асноўны дысплэй: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Дадатковы дыспллэй"
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Справа"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Зьлева"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Наладжваньне разумнага аўтаскрываньня"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Скінуць да стандартных"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Прытрымліваецца налад пераключэння прыкладанняў шматзадачнасці GNOME."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Паказваць док і нумары праграм"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Наладзіць паводзіны сярэдняй кнопкі мышы"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Наладзіць індыкатары актыўных праграм"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Наладзіць празрыстасьць"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Док"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Адмацаваць"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Прымацаваць у Доку"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s абнаўляецца, паўтарыце спробу пазней"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s абнаўляецца..."
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Усе вокны"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Новае вакно"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Запусьціць з выкарыстаньнем інтэграванае відэакарты"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Запусьціць з выкарыстаньнем дыскрэтнае відэакарты"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Пра праграму"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Выйсьці"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Закрыць %d акно"
+msgstr[1] "Закрыть %d вокны"
+msgstr[2] "Закрыть %d вокнаў"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Налады"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, патрабуе ўвагі"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d непрачытанае апавяшчэнне"
+msgstr[1] "%s, %d непрачытаныя апавяшчэнні"
+msgstr[2] "%s, %d непрачытаныя апавяшчэнні"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% завершана"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Прымантаваць"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Адмантаваць"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Выняць"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Не атрымалася прымантаваць “%s”"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Не атрымалася адмантаваць “%s”"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Не атрымалася выняць “%s”"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Апэрацыя мантаваньня ўжо выконваецца"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Апэрацыя адмантаваньня ўжю выконваецца"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Апэрацыя выманьня ўжо выконваецца"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Паказаць працоўны стол"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Аднавіць Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Сьметніца"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Ачысьціць сьметніцу"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Не атрымалася запусьціць “%s”"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Медыяплэер"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Невядомая назва"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Папярэдні"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Паўза"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Далей"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Пошук"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Прайграць"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Калі ўсталявана на \"мінімізаваць\", падвойны клік мінімізуе ўсе вокны "
+"праграмы."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Дзеяньне для Shift+Click"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Паказаць акно"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Мінімізаваць акно"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Запусьціць новы экземпляр"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Прагортка вокнаў праграмы"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Мінімізацыя ці агляд"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Паказаць перадпрагляд вокнаў"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Мінімізацыю ці перадпрагляд"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Фокус ці паказ перадпрагляду"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Фокус ці агляд окнаў"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Фокус, мінімізацыя ці паказ перадпрагляду"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Фокус, мінімізацыя ці агляд окнаў"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Паводзіны сярэдняй кнопкі мышы"
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Дзеяньне для сярэдняй кнопкі мышы"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Паводзіны Shift + сярэдняя кнопка мышы."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Дзеяньне для Shift+Middle-Click"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Уключыць падсветку элементаў як у Unity7"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Прымяніць эфэкт бляску."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Выкарыстоўваць акцэнтны колер"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Наладзіць стыль індыкатара"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Колер"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Колер граніцы"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Вышыня граніцы"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Паказваць док на:"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Паказваць на ўсіх дысплэях"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Пазыцыя на экране"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Зьнізу"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Зьверху"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Хаваць док, калі ён перакрываецца актыўнай праграмай. Даступныя больш "
+"наладаў."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Разумнае аўтаскрываньне"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Ліміт памеру дока"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Рэжым панэлі: павялічыць да граніцаў экрана"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Зьмясьціць абразкі ў цэнтры"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Ліміт памеру абразкоў"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Фіксаваны памер абразкоў: прагарніце, каб убачыць астатнія"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Масштаб миніятураў"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Становішча й памер"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Паказваць прымацаваныя праграмы"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Паказваць запушчаныя праграмы"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Ізаляваць працоўныя прасторы"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Паказваць неадкладныя вокны незалежна ад бягучай працоўнай прасторы"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Ізаляваць дысплэі"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Заўжды паказваць сфакусаваную праграму ў доку"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Калі адключана, гэтыя налады даступныя праз gnome-tweak-tool ці праз сайт "
+"дадаткаў."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Паказваць абразок <i>«Праграмы»</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Перамясьціць у пачатак доку"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Анімацыя пры націску <i>«Паказаць праграмы»</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "Перамясьціць <i>«Паказаць праграмы»</i> на мяжу дока ў рэжыме панэлі"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Паказваць сьметніцу"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Праграма запуску медыяплэера"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Выберыце, ці будзе праграма запуску мультымедыйнага прайгравальніка "
+"паказаная ў выглядзе квадрата, круга або адключана."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Паказаць квадрат"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Паказаць круг"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Адключыць"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ігнараваць відэаплэеры"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ігнараваць браўзеры"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Паказваць тамы і прылады"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Толькі калі прымантаваныя"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Уключаючы сеткавыя тамы"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Ізаляваць тамы, прылады і сьметніцу ад файлавага мэнэджарач"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Паказваць неадкладныя праграмы"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Паводзіны пры навядзенні"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "Выберыце, што паказваць пры навядзенні курсора на значок прыкладання."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Таксама паказаць папярэдні прагляд"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Паказаць толькі ўсплывальную падказку прыкладання"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Нічога не паказваць"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Схаваць цэтлікі абразкоў"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Калі ўключана, абразкі праграм будуць паказваць лічыльнікі апавяшчэньняў і "
+"прогрэс-бары (калі выкарыстоўваецца API Unity)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Паказваць колькасьць непрачытаных апавяшчэньняў"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Натыўны лічыльнік праграмы перавызначае лічыльнік апавяшчэньняў"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Абразкі"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Уключыць скарот Super+(0-9) для выбору праграм Можа таксама выкарыстоўвацца "
+"з Shift і Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Выкарыстоўваць клявіятурныя скароты для выбару праграм"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Праводзіны пры націсканьні на абразок запушчанай праграмы."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Дзеяньне пры націсканьні"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Мінімізаваць"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Паводзіны пры прагортцы па абразку праграмы."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Дзеяньне пры прагортцы"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr ""
+"Не будзе працаваць над значкамі, таму што ўключаны \"Фіксаваны памер "
+"значка\"."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Нічога не рабіць"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Пераключыць працоўную прасторы"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Паводзіны"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Эканомія прасторы празь зьмяншэньне водступаў і радыусу граніцаў."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Сьціснуць док"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Не скругляць куты"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Паказваць агляд пры запуску"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Некаторыя паляпшэньні для інтэграцыі дока з тэмай GNOME па змаўчаньні. "
+"Спэцыфічныя опцыі можна наладзіць ніжэй."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Выкарыстоўваць убудаваную тэму"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Наладзіць індыкатары колькасьці вокнаў"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Па змаўчаньні"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Кропкі"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Ква"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Лініі"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Сэгмэнты"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Зьлітна"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Бінарны"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Кропка"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Усталяваць фонавы колер для панэлі."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Наладзіць колер панэлі"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Наладка празрыстасьці фону панэлі."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Фіксаваная"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Дынамічная"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Непразрыстасьць"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Размыць змесціва за док-станцыяй, кнопкамі док-станцыі, папярэднім праглядам"
+" вокнаў і ўсплываючымі вокнамі. Даступны з GNOME Shell 51 і далей."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Эфект размыцця (GNOME 51 і пазней)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Вонкавы выгляд"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "вэрсія:"
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Перамяшчае панэль з рэжыму агляду, ператвараючы яе ў док"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Аўтар"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Вэб-старонка"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Гэтая праграма распаўсюджваецца БЕЗ ХОЦЬ-ЯКІХ ГАРАНТЫЙ.\n"
+"Глядзі <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, вэрсія 2 ці пазьнейшая</a> для інфармацыі.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Пра пашырэньне"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Налада мінімальнага і максымальнага значэньня непразрыстасьці"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Мінімальная непразрыстасьць"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Максымальная непразрыстасьць"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Паказаць нумары"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Часова паказваць нумары праграм побач з абразкамі пры націсканьні скароту."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Паказваць док, калі ён схаваны"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Калі выкарыстоўваецца аўтаскрываньне, док зьявіцца на хвілю пры націсканьні "
+"скароту."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Скарот для пазначаных опцыяў"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Сынтаксіс: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Затрымка схаваньня (сэк.)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Паказваць док пры падвядзеньні мышы да мяжы экрана."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Аўтаскрываньне"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Націснуць для паказу: неабходны націск, каб паказаць док"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Уключыць у поўнаэкранным рэжыме"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Паказваць док для неадкладных апавяшчэньняў"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Хаваць док, калі ён перакрываецца вакном праграмы."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Перакрыцьцё вокнамі"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Усе вокны"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Толькі актыўнае акно праграмы"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Толькі разгорнутыя вокны"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Заўжды зьверху"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Працягласьць анімацыі (сэк.)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Затрымка адкрыцьця (сэк.)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Мяжа ціску"
+
+#~ msgid "Dash"
+#~ msgstr "Панэль"
+
+#, javascript-format
+#~ msgid "%s is currently updating, cannot launch it!"
+#~ msgstr "%s зараз абнаўляецца, немагчыма запусьціць!"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Паказваць перадпрагляд адкрытых окнаў"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Паказваць абраныя праграмы"
+
+#~ msgid "Adaptive"
+#~ msgstr "Адаптыўная"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "Паказвае кропку для кожнага акна праграмы."
+
+#~ msgid ""
+#~ "With fixed icon size, only the edge of the dock and the <i>Show "
+#~ "Applications</i> icon are active."
+#~ msgstr ""
+#~ "Пры фіксаваным памеры абразкоў актыўныя толькі <i>Паказаць праграмы</i> иі "
+#~ "мяжа дока."
+
+#~ msgid "Switch workspace by scrolling on the dock"
+#~ msgstr "Пераключыць працоўныя прасторы прагорткаю па доку"
+
+#~ msgid "Only consider windows of the focused application"
+#~ msgstr "Прымяніць толькі да актыўных окнаў праграмы"
+
+#~ msgid "Dock Position"
+#~ msgstr "Разьмяшчэньне дока"
+
+#~ msgid "Dock is fixed and always visible"
+#~ msgstr "Док фіксаваны й заўжды бачны"
+
+#~ msgid "Show delay [ms]"
+#~ msgstr "Затрымка пры зьяўленьні [мс]"
+
+#~ msgid "Hide delay [ms]"
+#~ msgstr "Затрымка перад схаваньнем [мс]"
+
+#~ msgid "Application based intellihide"
+#~ msgstr "Разумнае аўтаскрыцьцё залежыць ад праграмаў"
+
+#~ msgid "Show the dock on following monitor (if attached)"
+#~ msgstr "Паказваць док на дадатковым дысплэі (калі падлучаны)"
+
+#~ msgid "Primary (default)"
+#~ msgstr "Галоўны (па змаўчаньні)"
+
+#~ msgid "Max height"
+#~ msgstr "Максымальная вышыня+"
+
+#~ msgid "Expand (experimental and buggy)"
+#~ msgstr "Расьцягнуць (экспэрымэнтальна і няўстойліва)"
+
+#~ msgid "Maximum icon size"
+#~ msgstr "Максымальны памер абразка"
+
+#~ msgid "Optional features"
+#~ msgstr "Дадатковыя функцыі"
+
+#~ msgid "Deadtime between each workspace switching [ms]"
+#~ msgstr "Затрымка між кожным пераключэньнем працоўных прастораў [мс]"
+
+#~ msgid "Only a 1px wide area close to the screen edge is active"
+#~ msgstr "Актыўная вобласьць - 1 піксэль ад мяжы экрана"
+
+#~ msgid "All the area of the dock is active"
+#~ msgstr "Уся вобласьць дока актыўная"
+
+#~ msgid "Customize actions on mouse click"
+#~ msgstr "Наладзіць дзеяньні пры націсканьні мышы"
+
+#~ msgid "Action on clicking on running app"
+#~ msgstr "Дзеяньне пры націсканьні на абразок запушчанай праграмы"
+
+#~ msgid "Minimize window on shift+click (double click for all app windows)"
+#~ msgstr ""
+#~ "Мінімізаваць акно пры націску shift+click (падвойны клік хавае ўсе вокны "
+#~ "праграмаў)"
+
+#~ msgid "Make message tray insensitive to mouse events"
+#~ msgstr "Зрабіць трэй паведамленьняў неадчувальным для падзеяў мышы"
+
+#~ msgid "Appearence and Themes"
+#~ msgstr "Вонкавы выгляд і тэмы"
+
+#~ msgid ""
+#~ "A customized theme is built in the extension. This is meant to work with the"
+#~ " default Adwaita theme: the dash is shrunk to save space, its background "
+#~ "transparency reduced, and custom indicators for the number of windows of "
+#~ "each application are added."
+#~ msgstr ""
+#~ "Тэма ўбудаваная ў пашырэньне. Гэта значыць, што яна працуе з прадвызначанай "
+#~ "тэмай Adwaita па змаўчаньні: Док паменшаны, каб захаваць прастору, "
+#~ "празрыстасьць фону абмежаваная,і дадазеныя карыстальніцкія нумары вокнаў "
+#~ "кожнай праграмы."
+
+#~ msgid ""
+#~ "Alternatively, for a better integration with custom themes, each "
+#~ "customization can be applied indipendently"
+#~ msgstr ""
+#~ "Альтэрнатыўна, для лепшай інтэграцыі з карыстальніцкімі тэмамі, кожны "
+#~ "парамэтар можна наладзіць незалежна"
+
+#~ msgid "Shrink the dash size by reducing padding"
+#~ msgstr "Паменшыць док празь зьмяншэньне водступаў"

@@ -1,0 +1,869 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2017-10-02 11:25+0700\n"
+"Last-Translator: Mahyuddin <yudi.al@gmail.com>\n"
+"Language-Team: Mahyuddin <yudi.al@gmail.com>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 1.8.11\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Monitor utama: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Monitor sekunder"
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Kanan"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Kiri"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Kustomisasi autohide yang cerdas"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Setel ulang ke bawaan"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Mengikuti pengaturan Peralihan Aplikasi Multitasking GNOME."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Tampilkan dock dan nomor aplikasi"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Sesuaikan perilaku klik menengah"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Sesuaikan indikator yang sedang berjalan"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Menyesuaikan opacity"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dock"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Lepas sematan"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Sematkan ke Dock"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s sedang diperbarui, coba lagi nanti"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s sedang diperbarui…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Semua Jendela"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Jendela Baru"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Luncurkan menggunakan Kartu Grafis Terintegrasi"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Luncurkan menggunakan Kartu Grafis Diskrit"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Detail Aplikasi"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Berhenti"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Keluar dari %d Windows"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Pengaturan"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, perlu perhatian"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d notifikasi yang belum dibaca"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% selesai"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Pasang"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Lepas"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Keluarkan"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Gagal memasang “%s”"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Gagal melepas “%s”"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Gagal mengeluarkan “%s”"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Operasi pemasangan sudah berlangsung"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Operasi pelepasan sudah berlangsung"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Operasi pengeluaran sudah berlangsung"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Tampilkan Desktop"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Pulihkan Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Sampah"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Kosongkan sampah"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Gagal meluncurkan “%s”"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Pemutar media"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Judul tidak diketahui"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Berhenti sebentar"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Berikutnya"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Mencari"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Putar"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Bila disetel untuk meminimalkan, klik ganda meminimalkan semua jendela "
+"aplikasi."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Tindakan Shift+Klik"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Menaikkan jendela"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimalkan jendela"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Luncurkan contoh baru"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Siklus melalui jendela"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimalkan atau ikhtisar"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Tampilkan pratinjau jendela"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimalkan atau tampilkan pratinjau"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Fokuskan atau tampilkan pratinjau"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Fokus atau penyebaran aplikasi"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Fokuskan, perkecil, atau tampilkan pratinjau"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Fokus, perkecil, atau sebarkan aplikasi"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Perilaku untuk Klik-Tengah."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Tindakan Klik-Tengah"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Perilaku untuk Shift+Klik-Tengah."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Tindakan Shift+Klik-Tengah"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Aktifkan Unity7 seperti item dengan lampu latar mengkilap"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Terapkan efek mengkilap."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Gunakan warna dominan"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Sesuaikan gaya indikator"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Warna"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Warna border"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Lebar border"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Tunjukkan dock pada"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Tunjukkan pada semua monitor"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Posisi pada layar"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Bawah"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Atas"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Sembunyikan dock saat menghalangi jendela aplikasi saat ini. Setelan yang "
+"lebih halus juga tersedia."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Autohide cerdas"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Batas ukuran dock"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Mode panel: meluas ke tepi layar"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Tempatkan ikon di tengah"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Batas ukuran ikon"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Ukuran ikon tetap: gulir untuk menampilkan ikon lain"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Skala ukuran pratinjau"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Posisi dan ukuran"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Tampilkan aplikasi yang disematkan"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Tampilkan aplikasi yang sedang berjalan"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Isolasi ruang kerja"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Tampilkan jendela mendesak meskipun ada ruang kerja saat ini"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Isolasi monitor"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Jaga agar aplikasi fokus selalu terlihat di dash"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Jika dinonaktifkan, setelan ini dapat diakses dari gnome-tweak-tool atau "
+"situs ekstensi."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Tampilkan ikon <i>Aplikasi</ i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Bergerak di awal dermaga"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animasi <i>Tampilkan Aplikasi</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Letakkan <i>Tampilkan Aplikasi</i> di tepi dock saat menggunakan mode Panel"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Tunjukkan tempat sampah"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Peluncur pemutar media"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Pilih apakah peluncur pemutar media ditampilkan dalam bentuk persegi, "
+"lingkaran, atau dinonaktifkan."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Tampilkan persegi"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Tampilkan bulat"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Nonaktifkan"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Abaikan pemutar video"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Abaikan browser"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Tampilkan volume dan perangkat"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Hanya jika dipasang"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Sertakan volume jaringan"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Isolasi volume, perangkat, dan jendela sampah dari pengelola file"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Goyangkan aplikasi yang mendesak"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Perilaku melayang"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "Pilih apa yang akan ditampilkan saat mengarahkan ikon aplikasi."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Tampilkan pratinjau juga"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Tampilkan hanya tooltip aplikasi"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Tunjukkan apa pun"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Tampilkan lambang ikon"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Ketika ikon aplikasi diaktifkan akan menampilkan penghitung notifikasi dan "
+"bilah kemajuan (jika Unity API digunakan)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Tampilkan jumlah notifikasi yang belum dibaca"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr ""
+"Penghitung yang disediakan aplikasi menggantikan penghitung notifikasi"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Peluncur"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Aktifkan Super+(0-9) sebagai cara pintas untuk mengaktifkan aplikasi. Ini "
+"juga bisa digunakan bersamaan dengan Shift dan Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Gunakan pintasan papan tik untuk mengaktifkan aplikasi"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Perilaku saat mengklik ikon aplikasi yang sedang berjalan."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Klik tindakan"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimalkan"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Perilaku saat menggulir pada ikon aplikasi."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Gulir tindakan"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "Tidak akan berfungsi pada ikon karena 'Ukuran ikon tetap' diaktifkan."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Tidak melakukan apapun"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Beralih ruang kerja"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Perilaku"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Hemat ruang padding mengurangi dan radius border."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Penyusutan dash"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Paksa tikungan lurus"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Tampilkan ikhtisar saat startup"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Beberapa penyesuaian dimaksudkan untuk mengintegrasikan dock dengan tema "
+"GNOME bawaan. Sebagai alternatif, pilihan spesifik dapat diaktifkan di bawah"
+" ini."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Gunakan tema bawaan"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Sesuaikan indikator penghitung windows"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Bawaan"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "titik"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Kotak"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Tanda hubung"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Tersegmentasi"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Padat"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Biner"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Dot"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Atur warna latar belakang untuk dash."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Sesuaikan warna dash."
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Cocokkan  opacity latar belakang."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Tetap"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dinamis"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Opacity"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Memburamkan konten di belakang dok, tombol dok, pratinjau jendela, dan "
+"popup. Tersedia mulai GNOME Shell 51 dan seterusnya."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Efek buram (GNOME 51 dan lebih baru)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Penampilan"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "versi: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Memindahkan dash keluar dari ikhtisar yang mengubahnya di dock"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Halaman web"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size = \"small\">Program ini hadir dengan TIDAK ADA JAMINAN TIDAK BENAR.\n"
+"Lihat <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\"> GNU General Public License, versi 2 atau yang lebih baru </a> untuk detailnya. </ Span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Tentang"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Sesuaikan nilai opacity minimum dan maksimum"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Opasitas minimal"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Opasitas maksimum"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Nomor overlay"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Untuk sementara menunjukkan nomor aplikasi di atas ikon, sesuai dengan "
+"pintasan."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Tunjukkan dock jika tersembunyi"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Jika menggunakan autohide, dock akan muncul dalam waktu singkat saat memicu "
+"pintasan."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Pintasan untuk opsi di atas"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Sintaks: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Sembunyikan batas waktu (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Tunjukkan dock dengan mouse hover di tepi layar."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Autohide"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Tekan untuk tampilkan: butuh tekanan untuk menunjukkan dock"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Aktifkan dalam mode layar penuh"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Tampilkan dok untuk pemberitahuan mendesak"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Tunjukkan dokk bila tidak menghalangi jendela aplikasi."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Dodge jendela"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Semua jendela"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Hanya fokus aplikasi jendela"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Hanya jendela yang maksimal"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Selalu di atas"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Durasi animasi (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Tampilkan batas waktu (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Ambang tekanan"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Tampilkan aplikasi favorit"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "Tampilkan titik untuk setiap jendela aplikasi."
+
+#~ msgid "0.000"
+#~ msgstr "0.000"
+
+#~ msgid ""
+#~ "With fixed icon size, only the edge of the dock and the <i>Show "
+#~ "Applications</i> icon are active."
+#~ msgstr ""
+#~ "Con la dimensione fissa delle icone, solo il bordo della dock e l'icona <i> "
+#~ "Mostra Applicazioni</i> sono attive."
+
+#~ msgid "Switch workspace by scrolling on the dock"
+#~ msgstr "Cambia spazio di lavoro scorrendo sulla dock"

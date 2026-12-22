@@ -1,0 +1,871 @@
+# Slovak translation of dash-to-dock-plus.
+# Copyright (C) 2016 Dušan Kazik
+# This file is distributed under the same license as the PACKAGE package.
+# Dušan Kazik <prescott66@gmail.com>, 2015, 2016.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2019-09-23 10:49+0200\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
+"Language-Team: \n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Poedit 2.2.1\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Primárny monitor: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Vedľajšom monitore "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Vpravo"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Vľavo"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Prispôsobenie inteligentného automatického skrývania"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Obnoviť pôvodné"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Nasleduje nastavenie prepínania aplikácií GNOME Multitasking."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Zobraziť dok a čísla aplikácii"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Prispôsobenie správania prostredného tlačidla"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Prispôsobenie indikátorov spustených aplikácií"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Prispôsobenie krytia"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dok"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Odopnúť"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Pripnúť na dok"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s sa aktualizuje, skúste to znova neskôr"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s sa aktualizuje..."
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Všetky okná"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Nové okno"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Spustite pomocou integrovanej grafickej karty"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Spustite pomocou samostatnej grafickej karty"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Podrobnosti o aplikácii"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Ukončiť"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Zatvorte okno %d"
+msgstr[1] "Ukončite %d Windows"
+msgstr[2] "Ukončite %d Windows"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Nastavenia"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, vyžaduje pozornosť"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d neprečítané oznámenie"
+msgstr[1] "%s, %d neprečítaných upozornení"
+msgstr[2] "%s, %d neprečítaných upozornení"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% dokončené"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Pripojiť"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Odpojiť"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Vysunúť"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Nepodarilo sa pripojiť „%s“"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Nepodarilo sa odpojiť „%s“"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Nepodarilo sa vysunúť „%s“"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Operácia montáže už prebieha"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Operácia odpojenia už prebieha"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Operácia vysunutia už prebieha"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Zobraziť pracovnú plochu"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Obnovte systém Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Kôš"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Vyprázdniť kôš"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Nepodarilo sa spustiť „%s“"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Prehrávač médií"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Neznámy názov"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Predchádzajúce"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Pauza"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Ďalej"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Hľadaj"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Prehrať"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Keď je nastavené na minimalizovanie, dvojklik minimalizuje všetky okná "
+"aplikácie."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Akcia Shift+Kliknutie"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Preniesť okno do popredia"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimalizovať okno"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Spustiť novú inštanciu"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Striedať okná"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimalizovať okno alebo zobraziť prehľad"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Zobraziť náhľady okien"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimalizujte alebo zobrazte ukážky"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Zamerajte alebo zobrazte ukážky"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Zameranie alebo rozšírenie aplikácie"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Zamerajte, minimalizujte alebo zobrazte náhľady"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Zamerajte sa, minimalizujte alebo rozšírte aplikáciu"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Správanie stredného tlačidla myši."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Akcia po kliknutí stredným tlačidlom"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Správanie stredného tlačidla pri stlačenom Shifte."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Akcia pri Shift+Klik stredným tlačidlom myši"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Povoliť Unity7 ako lesklé podsvietené položky"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Aplikujte lesklý efekt."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Použite dominantnú farbu"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Prispôsobenie štýlu indikátorov"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Farba"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Farba okraja"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Šírka okraja"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Zobraziť dok na"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Zobraziť na všetkých monitoroch"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Pozícia na obrazovke"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Na spodku"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Na vrchu"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Skryť dok, keď zasahuje do okna aktuálnej aplikácie. Sú dostupné "
+"podrobnejšie nastavenia."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Inteligentné automatické skrývanie"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Limit veľkosti doku"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Režim panelu: roztiahnutie ku hranám obrazovky"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Umiestnite ikony do stredu"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Limit veľkosti ikon"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Pevná veľkosť ikon: rolovaním odhalíte ostatné ikony"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Náhľad veľkosti mierky"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Pozícia a veľkosť"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Zobraziť pripnuté aplikácie"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Zobraziť spustené aplikácie"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Oddelené pracovné priestory"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Zobrazte naliehavé okná napriek aktuálnemu pracovnému priestoru"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Izolujte monitory"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Udržujte zameranú aplikáciu vždy viditeľnú na paneli"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Ak je voľba zakázaná, tieto nastavenia sú dostupné z nástroja Vyladenie "
+"alebo webovej stránky rozšírenia."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Zobraziť ikonu <i>Aplikácie</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Pohybujte sa na začiatku doku"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animovať položku <i>Zobraziť aplikácie</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Keď používate režim Panel, vložte <i>Zobraziť aplikácie</i> do okraja doku"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Ukážte smetný kôš"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Spúšťač prehrávača médií"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Vyberte, či sa spúšťač prehrávača médií zobrazí ako štvorec, kruh alebo "
+"deaktivovaný."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Zobraziť štvorec"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Zobraziť kruh"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Zakázať"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignorovať prehrávače videa"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorovať prehliadače"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Zobraziť zväzky a zariadenia"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Iba ak je namontovaný"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Zahrnúť sieťové zväzky"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Izolujte zväzky, zariadenia a okná koša zo správcu súborov"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Krútenie urgentných aplikácií"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Vznášanie sa"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr ""
+"Vyberte, čo sa má zobraziť pri umiestnení kurzora myši na ikonu aplikácie."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Zobraziť aj ukážku"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Zobraziť iba popis aplikácie"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Neukázať nič"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Zobraziť ikony emblémy"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Keď je táto funkcia povolená, ikony aplikácií budú zobrazovať počítadlá "
+"upozornení a indikátory priebehu (ak sa používa Unity API)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Zobraziť počet neprečítaných upozornení"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Počítadlo poskytované aplikáciou prepíše počítadlo upozornení"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Spúšťače"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Povoliť aktiváciu aplikácií klávesovými skratkami Super+(0+9). Túto skratku "
+"je možné tiež použiť so stlačeným Shiftom a Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Použiť klávesovú skratku na aktiváciu aplikácií"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Správanie pri kliknutí na ikonu spustenej aplikácie."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Akcia po kliknutí"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimalizovať"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Správanie pri použití kolieska myši na ikone aplikácie."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Akcia pri použití kolieska myši"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr ""
+"Nefunguje s ikonami, pretože je povolená možnosť „Pevná veľkosť ikony“."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Nevykonať nič"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Prepnúť pracovnú plochu"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Správanie"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Ušetrí miesto zmenšením rádiusu odsadenia a okrajov."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Zmenšiť panel"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Vynútiť rovný roh"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Zobraziť prehľad pri spustení"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Niekoľko úprav na integrovanie doku s predvolenou témou prostredia GNOME. "
+"Alternatívne môžu byť povolené špecifické voľby nižšie."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Použiť zabudovanú tému"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Prispôsobte si indikátory počítadla okien"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Predvolené"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Bodky"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Štvorce"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Čiarky"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Segmentované"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Pevné"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Binárne"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Bodka"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Nastaví farbu pozadia panelu."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Prispôsobenie farby panelu"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Vyladí krytie pozadia panelu."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Opravené"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dynamický"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Krytie"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Rozmazať obsah za dokom, tlačidlami doku, náhľadmi okien a kontextovými "
+"oknami. Dostupné od GNOME Shell 51 vyššie."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Efekt rozostrenia (GNOME 51 a novší)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Vzhľad"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "verzia: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Presunie panel z prehľadu transformovaním do doku"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Vytvoril"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Webová stránka"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Tento program je ABSOLÚTNE BEZ ZÁRUKY.\n"
+"Pre viac podrobností si pozrite <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">Licenciu GNU General Public, verzie 2 alebo novšiu</a>.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "O rozšírení"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Prispôsobte minimálne a maximálne hodnoty nepriehľadnosti"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Minimálna nepriehľadnosť"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Maximálna nepriehľadnosť"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Čísla aplikácii"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "Krátko zobraziť čísla aplikácii zodpovedajúce klávesovej skratke."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Zobraziť dok, ak je skrytý"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Ak je zapnuté automatické skrývanie, stlačením klávesovej skratky sa dok na "
+"okamih zobrazí."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Klávesová skratka"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Časový limit na skrytie (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Zobrazí dok prejdením myši na hranu obrazovky."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Automatické skrytie"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Zobraziť dok až po zatlačení na okraj obrazovky"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Povoliť v režime na celú obrazovku"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Zobraziť dok pre naliehavé upozornenia"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Zobrazí dok, keď nebude zasahovať do okien aplikácií."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Vyhýbať sa oknám"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Všetky okná"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Iba zamerané okná aplikácií"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Iba maximalizované okná"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Vždy na vrchole"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Trvanie animácie (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Zobraziť časový limit (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Medza tlaku"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Zobraziť obľúbené aplikácie"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "Zobrazí bodku za každé okno aplikácie."
+
+#~ msgid "0.000"
+#~ msgstr "0.000"
+
+#~ msgid ""
+#~ "With fixed icon size, only the edge of the dock and the <i>Show "
+#~ "Applications</i> icon are active."
+#~ msgstr ""
+#~ "S pevnou veľkosťou ikon je aktívna iba hrana doku a ikona <i>Zobraziť "
+#~ "aplikácie</i>."
+
+#~ msgid "Switch workspace by scrolling on the dock"
+#~ msgstr "Prepínať pracovné priestory rolovaním na doku"

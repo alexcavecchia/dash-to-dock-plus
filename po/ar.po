@@ -1,0 +1,975 @@
+# Arabic translation for dash-to-dock-plus.
+# Copyright (C) 2025 dash-to-dock-plus's COPYRIGHT HOLDER
+# This file is distributed under the same license as the dash-to-dock-plus package.
+# Faissal Chamekh <chamfay@gmail.com>, 2015.
+# Ahmed Najmawi <iramosu@protonmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2025-08-02 14:32+0300\n"
+"Last-Translator: Ahmed Najmawi <iramosu@protonmail.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "الشاشة الأساسية: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "شاشة ثانوية "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "يمين"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "يسار"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "تخصيص الإخفاء التلقائي الذكي"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "صفِّر إلى الإعدادات المبدئية"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "يتبع GNOME إعداد تبديل التطبيقات المتعددة المهام."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "إظهار الشريط وأرقام التطبيقات"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "تخصيص سلوك النقرة الوسطى"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "تخصيص مؤشرات التشغيل"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "تخصيص العتامة"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "الشريط"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "ألغِ التثبيت"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "ثبِّت في الشريط"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "يحدَّث %s حاليًا. أعِد المحاولة لاحقًا"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "يُحدَّث %s…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "جميع النوافذ"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "نافذة جديدة"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "شغِّل باستخدام بطاقة الرسوميات المدمجة"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "شغِّل باستخدام بطاقة الرسوميات المنفصلة"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "تفاصيل التطبيق"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "غادِر"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "لا تغادر أي نوافذ"
+msgstr[1] "غادر نافذة"
+msgstr[2] "غادر نافذتين"
+msgstr[3] "غادر %d نوافذ"
+msgstr[4] "غادر %d نافذة"
+msgstr[5] "غادر %d نافذة"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s، يحتاج إلى اهتمام"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s، %d إشعار غير مقروء"
+msgstr[1] "%s، %d الإشعارات غير المقروءة"
+msgstr[2] "%s، %d الإشعارات غير المقروءة"
+msgstr[3] "%s، %d الإشعارات غير المقروءة"
+msgstr[4] "%s، %d الإشعارات غير المقروءة"
+msgstr[5] "%s، %d الإشعارات غير المقروءة"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s، %d%% كاملة"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "ضُم"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "افصل"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "أخرِج"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "تعذَّر ضم «%s»"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "تعذَّر فصل «%s»"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "تعذَّر إخراج «%s»"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "عملية الضم تنفَّذ بالفعل"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "عملية الفصل تنفَّذ بالفعل"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "عملية الإخراج تنفَّذ بالفعل"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "عرض سطح المكتب"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "استعادة ويندوز"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "المهملات"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "أفرغ المهملات"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "تعذَّر تشغيل «%s»"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "مشغل الوسائط"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "عنوان غير معروف"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "سابق"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+#: media.js:2524
+msgid "Next"
+msgstr "التالي"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "بحث"
+
+#: media.js:2662
+msgid "Play"
+msgstr "تشغيل"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"عندما ضبط الخيار على التصغير، فإن النقر المزدوج يصغِّر كل نوافذ التطبيق."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "إجراء Shift+نقرة"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "ارفع النافذة"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "صغِّر النافذة"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "شغِّل مثيلًا جديدًا"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "بدِّل بين النوافذ"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "صغِّر أو اذهب للمنظور العام"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "أظهر معاينات النوافذ"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "صغِّر أو أظهر المعاينات"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "ركِّز أو أظهر المعاينات"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "ركِّز أو استعرض نوافذ التطبيق"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "ركِّز أو صغِّر أو أظهر المعاينات"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "ركِّز أو صغِّر أو استعرض نوافذ التطبيق"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "يحدد سلوك النقر بالزر الأوسط."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "إجراء النقرة الوسطى"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "يحدد سلوك Shift+نقرة وسطى."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "إجراء Shift+نقرة وسطى"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "تفعيل العناصر اللامعة ذات الإضاءة الخلفية كما في يونتي 7"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "طبِّق التأثير اللامع."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "استخدام اللون السائد"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "تخصيص نمط المؤشر"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "اللون"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "لون الحدود"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "عرض الحدود"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "أظهر الشريط على"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "أظهر على كل الشاشات"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "الموضع على الشاشة"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "أسفل"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "أعلى"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr "يخفِ الشريط عندما يعيق نافذة للتطبيق الحالي. تتوفر إعدادات أكثر دقة."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "الإخفاء التلقائي ذكي"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "حد حجم الشريط"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "وضع اللوحة: مدِّد إلى حافة الشاشة"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "ضع الأيقونات في المنتصف"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "حد حجم الأيقونات"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "حجم أيقونات ثابت: مرِّر لإظهار الأيقونات الأخرى"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "مقياس حجم المعاينة"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "الموضع والحجم"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "إظهار التطبيقات المثبتة"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "إظهار التطبيقات المشغَّلة"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "اعزل مساحات العمل"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "أظهر النوافذ العاجلة بغض النظر عن مساحة العمل الحالية"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "اعزل الشاشات"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "إبقاء التطبيق المركَّز عليه ظاهرًا دائمًا في الشريط"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"إن عُطِّل هذا الخيار، فيمكن الوصول لهذه الإعدادات من أداة «تطويعات» جنوم أو "
+"موقع الامتدادات."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "إظهار أيقونة <i>التطبيقات</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "انقل إلى بداية الشريط"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "حرِّك زر <i>أظهر التطبيقات</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "ضع زر <i>أظهر التطبيقات</i> في حافة الشريط عند استخدام وضع اللوحة"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "أظهر المهملات"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "مشغل الوسائط"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr "اختر ما إذا كان مشغل الوسائط سيظهر كمربع أو دائرة أو معطل."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "عرض مربع"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "عرض دائري"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "تعطيل"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "تجاهل مشغلات الفيديو"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "تجاهل المتصفحات"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "أظهر وسائط التخزين والأجهزة"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "إن كانت موصولة حصرًا"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "أدرج مجلدات الشبكة"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "عزل نوافذ وسائط التخزين والأجهزة والمهملات عن مدير الملفات"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "هز التطبيقات العاجلة"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "سلوك التمرير"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "اختر ما تريد إظهاره عند تحريك أيقونة التطبيق."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "إظهار المعاينة أيضًا"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "إظهار تلميح أدوات التطبيق فقط"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "لا تظهر شيئا"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "إظهار شارات الأيقونات"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"عند تفعيل هذا، فستُظهر أيقونات التطبيقات عدادات التنبيهات وأشرطة التقدم (إذا"
+" استُخدمت واجهة يونتي البرمجية)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "أظهر عدد التنبيهات غير المقروءة"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "اجعل العداد الذي يوفره التطبيق يتجاوز عداد التنبيهات"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "المشغِّلات"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"يفعِّل المفتاح الخارق (Super)+(0-9) كاختصارات لتنشيط التطبيقات. يمكن "
+"استخدامها أيضًا مع مفتاحي Shift و Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "استخدام اختصارات لوحة المفاتيح لتنشيط التطبيقات"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "يحدد السلوك عند النقر على أيقونة تطبيق قيد التشغيل."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "إجراء النقرة"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "صغِّر"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "يحدد السلوك عند التمرير على أيقونة تطبيق."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "إجراء التمرير"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "لن يعمل على الرموز لأنه تم تمكين \"حجم الرمز الثابت\"."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "لا تفعل شيئًا"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "بدِّل مساحة العمل"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "السلوك"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "يوفِّر مساحة بتقليل الحاشية ونصف قطر الحدود."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "تقليص الشريط"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "فرض زاوية مستقيمة"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "إظهار المنظور العام عند الإقلاع"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"بضع تخصيصات تهدف إلى دمج الشريط مع سمة جنوم المبدئية. بدلًا من ذلك، يمكنك "
+"تمكين خيارات محددة أدناه."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "استخدام السمة المدمجة"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "خصِّص مؤشرات عداد النوافذ"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "المبدئي"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "نِقاط"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "مربعات"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "شُرَط"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "مُجزَّأ"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "مُصمَت"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "سليورا"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "مترو"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "ثنائي"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "نُقط"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "يعيِّن لون خلفية الشريط."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "تخصيص لون الشريط"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "يضبط عتامة خلفية الشريط."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "ثابتة"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "متحركة"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "العتامة"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"قم بطمس المحتوى خلف الإرساء وأزرار الإرساء ومعاينات النوافذ والنوافذ "
+"المنبثقة. متوفر من GNOME Shell 51 فصاعدًا."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "تأثير التمويه (GNOME 51 والإصدارات الأحدث)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "المظهر"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "الإصدار: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "ينقل الشريط خارج المنظور العام ليحوِّله إلى مرسى."
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "أنشئه"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "صفحة الوِب"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">يأتي هذا البرنامج دون أي ضمانات على الإطلاق.\n"
+"راجع <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">رخصة جنو العمومية، الإصدار 2 أو أحدث</a> لمزيد من التفاصيل.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "عن"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "تخصيص قيم العتامة الدنيا والقصوى"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "العتامة الدنيا"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "العتامة القصوى"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "عرض الأرقام"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "يظهر أرقام التطبيقات مؤقتًا فوق الأيقونات بما يوافق الاختصار."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "إظهار الشريط إن كان مخفيًا"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"عند استخدام الإخفاء التلقائي، قسيظهر الشريط لوقت قصير عند تفعيل الاختصار."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "اختصار الخيارات أعلاه"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "الصيغة: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "مهلة الإخفاء (ث)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "يظهر الشريط بتمرير الفأرة على حافة الشاشة."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "الإخفاء التلقائي"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "ادفع للإظهار: تطلَّب ضغطًا لإظهار الشريط"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "فعِّل في وضع ملء الشاشة"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "أظهر الشريط للتنبيهات العاجلة"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "يظهر الشريط عندما لا يعيق نوافذ التطبيقات."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "تفادي النوافذ"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "كل النوافذ"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "نوافذ التطبيق المركَّز عليه فقط"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "النوافذ المكبرة فقط"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "دائمًا في الأعلى"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "مدة التحريك (ث)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "مهلة الإظهار (ث)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "عتبة الضغط"
+
+#~ msgid "Dash"
+#~ msgstr "الشريط"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "أظهر معاينات النوافذ المفتوحة"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "أظهر التطبيقات المفضّلة"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "أظهر نقطة لكل نوافذة من التطبيق."
+
+#~ msgid "0.000"
+#~ msgstr "0.000"
+
+#~ msgid "Switch workspace by scrolling on the dock"
+#~ msgstr "بدّل مساحة العمل عند التمرير فوق المرساة"
+
+#~ msgid "Dock Position"
+#~ msgstr "موضع المرساة"
+
+#~ msgid "Dock is fixed and always visible"
+#~ msgstr "المرساة ثابتة وظاهرة دائما"
+
+#~ msgid "Show delay [ms]"
+#~ msgstr "تأخير الظهور (ميلي ثانية)"
+
+#~ msgid "Hide delay [ms]"
+#~ msgstr "تأخير الإخفاء (ميلي ثانية)"
+
+#~ msgid "Application based intellihide"
+#~ msgstr "إخفاء تلقائي على حسب التطبيق"
+
+#~ msgid "Show the dock on following monitor (if attached)"
+#~ msgstr "أظهر المرساة في الشاشة الحالية (إن وُصلت)"
+
+#~ msgid "Primary (default)"
+#~ msgstr "الأساسية (الافتراضي)"
+
+#~ msgid "1"
+#~ msgstr "1"
+
+#~ msgid "2"
+#~ msgstr "2"
+
+#~ msgid "3"
+#~ msgstr "3"
+
+#~ msgid "4"
+#~ msgstr "4"
+
+#~ msgid "Max height"
+#~ msgstr "الارتفاع الأقصى"
+
+#~ msgid "Expand (experimental and buggy)"
+#~ msgstr "تمديد (تجريبي)"
+
+#~ msgid "Maximum icon size"
+#~ msgstr "الحجم الأقصى للأيقونة"
+
+#~ msgid "16"
+#~ msgstr "16"
+
+#~ msgid "24"
+#~ msgstr "24"
+
+#~ msgid "32"
+#~ msgstr "32"
+
+#~ msgid "48"
+#~ msgstr "48"
+
+#~ msgid "64"
+#~ msgstr "64"
+
+#~ msgid "Optional features"
+#~ msgstr "ميزات إضافية"
+
+#~ msgid "Deadtime between each workspace switching [ms]"
+#~ msgstr "الوقت بين تبديل كل مساحة عمل"
+
+#~ msgid "Only a 1px wide area close to the screen edge is active"
+#~ msgstr "مساحة بعرض 1 بكسل فقط قريبة من حافة الشاشة هي النشطة"
+
+#~ msgid "All the area of the dock is active"
+#~ msgstr "جميع مناطق المرساة نشطة"
+
+#~ msgid "Customize actions on mouse click"
+#~ msgstr "خصّص حدث النقر على الفأرة"
+
+#~ msgid "Action on clicking on running app"
+#~ msgstr "الحدث عن النقر على تطبيق قيد التشغيل"
+
+#~ msgid "Minimize window on shift+click (double click for all app windows)"
+#~ msgstr ""
+#~ "تصغير النافذة عند النقر مع shift (الضغط المزدوج بالنسبة لكل نوافذ التطبيق)"
+
+#~ msgid "Make message tray insensitive to mouse events"
+#~ msgstr "اجعل رسالة التنبيه غير حساسة لأحداث الفأرة"
+
+#~ msgid "Appearence and Themes"
+#~ msgstr "المظهر والسمة"
+
+#~ msgid ""
+#~ "A customized theme is built in the extension. This is meant to work with the"
+#~ " default Adwaita theme: the dash is shrunk to save space, its background "
+#~ "transparency reduced, and custom indicators for the number of windows of "
+#~ "each application are added."
+#~ msgstr ""
+#~ "تم تضمين سمة مخصّصة للإضافة، هذا يعني أنها تعمل مع السمة الافتراضية Adwaita:"
+#~ " تقليص المرساة لكسب مساحة، إنقاص شفافيتها، كذلك تم إضافة مؤشرات لعدد نوافذ "
+#~ "التطبيق."
+
+#~ msgid ""
+#~ "Alternatively, for a better integration with custom themes, each "
+#~ "customization can be applied indipendently"
+#~ msgstr "بدلا من هذا، لتكاملية أفضل مع سمات مخصّصة، كل تخصيص يطبّق على حدة"
+
+#~ msgid "Shrink the dash size by reducing padding"
+#~ msgstr "مساحة المرساة بإنقاص الحشو"
+
+#~ msgid "Only when in autohide"
+#~ msgstr "فقط عند الإخفاء التلقائي"

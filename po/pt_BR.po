@@ -1,0 +1,878 @@
+# Dash To Dock Plus Brazilian Portuguese translation.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Carlos Alberto Junior Spohr Poletto <carlos.spohr@gmail.com>, 2012.
+# Fábio Nogueira <fnogueira@gnome.org>, 2016.
+# Lucas Fank <lucaslucasfank@gmail.com>, 2021.
+# Ronaldo Costa <ronaldocosta@oceanica.ufrj.br>, 2022.
+# Cristiano Fraga G. Nunes <cfgnunes@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2026-09-21 15:54-0300\n"
+"Last-Translator: Cristiano Fraga G. Nunes <cfgnunes@gmail.com>\n"
+"Language-Team: Português do Brasil <ronaldocosta@oceanica.ufrj.br>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Monitor primário: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Monitor secundário "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Direita"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Esquerda"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Configuração da ocultação inteligente"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Restaurar padrões"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr ""
+"Segue a configuração de alternância de aplicativos do GNOME Multitasking."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Mostrar os números do dock e dos aplicativos"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Personalizar o comportamento do clique do botão do meio"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Personalizar os indicadores de execução"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Personalizar a opacidade"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dock"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Desafixar"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Fixar no dock"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s está sendo atualizado, tente novamente mais tarde"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s está sendo atualizado…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Todas as janelas"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Nova janela"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Iniciar usando a placa de vídeo integrada"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Iniciar usando a placa de vídeo dedicada"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Detalhes do aplicativo"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Sair"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Fechar %d janela"
+msgstr[1] "Fechar %d janelas"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Configurações"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, precisa de atenção"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d notificação não lida"
+msgstr[1] "%s, %d notificações não lidas"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% concluído"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Montar"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Desmontar"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Ejetar"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Falha ao montar “%s”"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Falha ao desmontar “%s”"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Falha ao ejetar “%s”"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Montagem já em andamento"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Desmontagem já em andamento"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Ejeção já em andamento"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Exibir Desktop"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Retornar janelas"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Lixeira"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Esvaziar lixeira"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Falha ao iniciar “%s”"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Reprodutor de mídia"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Título desconhecido"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Anterior"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Pausar"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Próxima"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Buscar posição"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Reproduzir"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Quando definido como minimizar, um clique duplo minimiza todas as janelas do"
+" aplicativo."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Ação do Shift+Clique"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Trazer janela para frente"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimizar janela"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Iniciar nova instância"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Alternar entre janelas"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimizar ou visão geral"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Mostrar pré-visualizações das janelas"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimizar ou mostrar pré-visualizações"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Focar ou mostrar pré-visualizações"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Focar ou espalhar aplicativo"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Focar, minimizar ou mostrar pré-visualizações"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Focar, minimizar ou espalhar aplicativo"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Comportamento do clique do botão do meio."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Ação do clique do botão do meio"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Comportamento para Shift+clique do botão do meio."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Ação do Shift+Clique com o botão do meio"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Ativar itens brilhantes retroiluminados, como no Unity 7"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Aplicar efeito brilhante."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Usar cor dominante"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Personalizar o estilo do indicador"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Cor"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Cor da borda"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Largura da borda"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Mostrar o dock em"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Mostrar em todos os monitores"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Posição na tela"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Inferior"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Superior"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Ocultar o dock quando ele obstruir uma janela do aplicativo atual. "
+"Configurações mais detalhadas estão disponíveis."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Ocultação inteligente"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Limite do tamanho do dock"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Modo painel: estender até a borda da tela"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Centralizar ícones"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Limite do tamanho dos ícones"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Tamanho fixo dos ícones: role para mostrar outros ícones"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Escala do tamanho da pré-visualização"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Posição e tamanho"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Mostrar aplicativos fixados"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Mostrar aplicativos em execução"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Isolar espaços de trabalho"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Mostrar janelas urgentes apesar do espaço de trabalho atual"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Isolar monitores"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Manter o aplicativo em foco sempre visível no dock"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Se desativado, essas configurações ficam acessíveis pelo gnome-tweak-tool ou"
+" pelo site da extensão."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Exibir ícone dos <i>Aplicativos</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Mover para o início do dock"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animar <i>Mostrar aplicativos</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Colocar <i>Mostrar aplicativos</i> em uma extremidade do dock ao usar o modo"
+" painel"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Exibir lixeira"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Lançador de mídia"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Escolha se o lançador de mídia será exibido como quadrado, redondo ou "
+"desabilitado."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Mostrar quadrado"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Mostrar redondo"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Desabilitar"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignorar players de vídeo"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorar navegadores"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Exibir volumes e dispositivos"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Somente se montados"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Incluir volumes de rede"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr ""
+"Isolar as janelas de volumes, dispositivos e lixeira das do gerenciador de "
+"arquivos"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Balançar aplicativos urgentes"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Comportamento ao passar o mouse"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr ""
+"Escolha o que mostrar ao passar o mouse sobre o ícone de um aplicativo."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Mostrar também pré-visualização"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Mostrar somente dica do aplicativo"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Não mostrar nada"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Mostrar emblemas nos ícones"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Quando ativado, os ícones dos aplicativos mostrarão contadores de "
+"notificações e barras de progresso (se a API do Unity estiver em uso)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Mostrar o número de notificações não lidas"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr ""
+"O contador fornecido pelo aplicativo substitui o contador de notificações"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Lançadores"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Ativar Super+(0-9) como atalhos para abrir aplicativos. Também pode ser "
+"usado junto com Shift e Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Usar atalhos de teclado para ativar aplicativos"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Comportamento ao clicar no ícone de um aplicativo em execução."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Ação do clique"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimizar"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Comportamento ao rolar sobre o ícone de um aplicativo."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Ação da rolagem"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr ""
+"Não funciona sobre os ícones porque a opção 'Tamanho fixo dos ícones' está "
+"ativada."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Não fazer nada"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Alternar espaço de trabalho"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Economizar espaço reduzindo o preenchimento e o raio das bordas."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Encolher o dock"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Forçar canto reto"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Mostrar visão geral ao iniciar"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Algumas personalizações para integrar o dock ao tema padrão do GNOME. Como "
+"alternativa, opções específicas podem ser ativadas abaixo."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Usar tema integrado"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Personalizar os indicadores de contagem de janelas"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Padrão"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Pontos"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Quadrados"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Traços"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Segmentado"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Sólido"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Binário"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Ponto"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Definir a cor de fundo do dock."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Personalizar a cor do dock"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Ajustar a opacidade do fundo do dock."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Fixo"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dinâmico"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Opacidade"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Desfoca o conteúdo atrás da dock, botões da dock, pré-visualizações de "
+"janelas e popups. Disponível a partir do GNOME Shell 51."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Efeito Blur (GNOME 51 em diante)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Aparência"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "versão: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Move o dash para fora da visão geral e o transforma em um dock"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Criado por"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Página web"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Este programa é distribuído SEM QUALQUER GARANTIA.\n"
+"Consulte a <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">Licença Pública Geral GNU, versão 2 ou posterior</a> para mais detalhes.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Sobre"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Personalizar os valores mínimo e máximo de opacidade"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Opacidade mínima"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Opacidade máxima"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Sobreposição de número"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Mostrar temporariamente os números dos aplicativos sobre os ícones, "
+"correspondentes ao atalho."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Mostrar o dock quando estiver oculto"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Se a ocultação automática estiver ativada, o dock aparecerá por um curto "
+"período ao acionar o atalho."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Atalho para as opções acima"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Sintaxe: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Tempo para ocultar (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Mostrar o dock ao passar o mouse na borda da tela."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Ocultar automaticamente"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Pressionar para mostrar: exigir pressão para exibir o dock"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Ativar no modo de tela cheia"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Mostrar o dock para notificações urgentes"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Mostrar o dock quando ele não cobrir janelas de aplicativos."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Desviar das janelas"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Todas as janelas"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Somente as janelas do aplicativo em foco"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Somente janelas maximizadas"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Sempre por cima"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Duração da animação (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Tempo para mostrar (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Limiar de pressão"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Mostrar aplicativos favoritos"
+
+#~ msgid "Dash"
+#~ msgstr "Dash"
+
+#~ msgid "Open Windows"
+#~ msgstr "Janelas abertas"
+
+#, javascript-format
+#~ msgid "Dash To Dock Plus %s"
+#~ msgstr "%s do Dash To Dock Plus"
+
+#~ msgid "Move the applications button at the beginning of the dock"
+#~ msgstr "Mover o botão de aplicativos para o início do dock"

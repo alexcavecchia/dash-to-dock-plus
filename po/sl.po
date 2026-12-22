@@ -1,0 +1,864 @@
+# Slovenian translation for dash-to-dock-plus
+# Copyright (C) 2021 dash-to-dock-plus COPYRIGHT HOLDER
+# This file is distributed under the same license as the dash-to-dock-plus package.
+#
+# Matej Urbančič <mateju@src.gnome.org>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2023-07-13 18:42+0200\n"
+"Last-Translator: Matej Urbančič <mateju@src.gnome.org>\n"
+"Language-Team: Slovenian <gnome-si@googlegroups.com>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100>=3 && n%100<=4 ? 2 : 3);\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-SourceCharset: ISO-8859-1\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Osnovni zaslon: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Sekundarni monitor "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Desno"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Levo"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Pametno prilagajanje samodejnega skrivanja"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Ponastavi na privzeto"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Sledi nastavitvi preklapljanja aplikacij večopravilnosti GNOME."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Pokaži izbirnik in številke programov"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Prilagodi obnašanje srednjega klika"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Prilagodi kazalnike zagnanih programov"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Prilagodi prosojnost"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Izbirnik"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Odpni"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Pripni na izbirnik"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s se posodablja, poskusite znova pozneje"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s se posodablja ..."
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Vsa okna"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Novo okno"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Zagon z integrirano grafično kartico"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Zagon z diskretno grafično kartico"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Podrobnosti aplikacije"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Končaj"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Zaprite okno %d"
+msgstr[1] "Zaprite %d Windows"
+msgstr[2] "Zaprite %d Windows"
+msgstr[3] "Zaprite %d Windows"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Nastavitve"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, potrebuje pozornost"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d neprebrano obvestilo"
+msgstr[1] "%s, %d neprebrana obvestila"
+msgstr[2] "%s, %d neprebrana obvestila"
+msgstr[3] "%s, %d neprebrana obvestila"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% končano"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Priklopi"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Odklopi"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Izvrzi"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Priklapljanje programa »%s« je spodletelo!"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Odklapljanje programa »%s« je spodletelo!"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Izmetavanje nosilca »%s« je spodletelo!"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Priklapljanje je že v teku"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Odklapljanje je že v teku"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Izmetavanje je že v teku"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Prikaži namizje"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Obnovi Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Smeti"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Izprazni smeti"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Zagon »%s« ni uspel"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Medijski predvajalnik"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Neznan naslov"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Prejšnja"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Premor"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Naprej"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Iskanje"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Predvajaj"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Vrednost, nastavljena na skrčenje okna, ob kliku skrči vsa okna programa."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Dejanje s Shift+Klik"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Dvigni okno"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Skrči okno"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Zaženi novo okno"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Preklopi med okni"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Skrči ali pokaži predogled"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Pokaži predogled odprtih oken"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Skrči ali pokaži predogled"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Postavi v žarišče ali pokaži predogled"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Postavi v žarišče oziroma pokaži okna programa"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Postavi v žarišče, skrči ali pokaži predogled"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Postavi v žarišče, skrči oziroma pokaži okna programa"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Obnašanje klika srednjega gumba miške."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Dejanje klika srednjega gumba miške"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Obnašanje z dvigalko podprtega klika srednjega gumba miške."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Dejanja ob z dvigalko podprtem srednjem kliku"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Omogoči učinek sijaja predmetov z Unity 7"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Uveljavi učinek sijaja."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Uporabi poudarjeno barvo"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Prilagodi slog kazalnika"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Barva"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Barva robov"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Širina robov"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Pokaži izbirnik na"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Pokaži na vseh zaslonih"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Položaj na zaslonu"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Spodaj"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Zgoraj"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Izbirnik se skrije, ko ga potisne okno trenutno uporabljenega programa. Na "
+"voljo so še podrobne nastavitve."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Pametno samodejno skrivanje"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Omejitev velikosti izbirnika"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Pladenjski način: razširi do roba zaslona"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Postavi ikone v sredino"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Omejitev velikosti ikon"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Stalna velikost ikon: z drsanjem se pokažejo druge ikone"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Raven velikosti predogleda"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Položaj in velikost"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Pokaži pripete programe"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Pokaži zagnane programe"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Razvrsti po delovnih površinah"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Pokaži nujne programe neodvisno od delovne površine"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Razvrsti po zaslonih"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Ohrani okno v žarišču vedno vidno v izbirniku"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Če možnost ni izbrana, so nastavitve dostopne v programu gnome-tweak-tool in"
+" na strani razširitev."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Pokaži ikono <i>Programi</i>"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Premakni na začetek izbirnika"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animiraj ikono <i>Pokaži programe</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Postavi <i>Pokaži programe</i> na rob izbirnika pri uporabi pladenjskega "
+"načina"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Pokaži ikono smeti"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Zaganjalnik medijskih predvajalnikov"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Izberite, ali je zaganjalnik predstavnostnega predvajalnika prikazan kot "
+"kvadrat, krog ali onemogočen."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Prikaži kvadrat"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Pokaži krog"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Onemogoči"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignoriraj video predvajalnike"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorirajte brskalnike"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Pokaži pogone in naprave"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Le priklopljene"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Pokaži tudi omrežne pogone"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Izloči pogone, naprave in smeti iz upravljalnika oken"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Zatresi ikono nujnih programov"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Obnašanje lebdenja"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr ""
+"Izberite, kaj želite prikazati, ko premaknete miškin kazalec na ikono "
+"aplikacije."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Pokaži tudi predogled"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Prikaži samo opis orodja aplikacije"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Nič ne pokaži"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Pokaži embleme ikon"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Izbrana možnost določa prikaz obvestilnih števcev in vrstic napredka (če je "
+"uporabljen vmesnik API Unity)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Pokaži število neprebranih obvestil okna"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Števec programa naj prepiše prikaz števca izbirnika"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Zaganjalniki"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Omogoči tipke Super+(0-9) kot tipkovne bližnjice za zagon programov, dodatno"
+" pa je mogoče uporabiti tudi izbirni tipki Shift in Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Uporabi tipkovne bližnjice za zagon programov"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Obnašanje ob kliku na ikono že zagnanega programa."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Dejanje ob kliku"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Skrči okno"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Obnašanje med drsanjem na ikoni programa."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Zdrsni po oknu"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "Ne bo deloval prek ikon, ker je omogočena »Fiksna velikost ikon«."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Ne stori ničesar"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Preklopi delovni prostor"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Obnašanje"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Prilagoditev zmanjša blazinjenje in radij robov."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Skrči izris izbirnika"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Vsili raven rob"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Pokaži predogled ob zagonu"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Manj prilagoditev pomeni večjo usklajenost izbirnika s privzeto temo GNOME, "
+"možnosti prilagoditev pa so zbrane spodaj."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Uporabi vgrajeno temo"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Prilagodi prikaz števcev odprtih oken"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Privzeto"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Pike"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Kvadrati"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Črtice"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Črte"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Rob"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Dvojiško"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Pika"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Nastavi barvo ozadja izbirnika."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Prilagodi barvo izbirnika"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Prilagajanje prosojnosti ozadja izbirnika."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Določeno"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dinamično"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Prosojnost"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Zameglite vsebino za dokom, gumbe doka, predoglede oken in pojavna okna. Na "
+"voljo od GNOME Shell 51 naprej."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Učinek zameglitve (GNOME 51 in novejše)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Videz"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "različica: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Premakne ploščo programov iz predogleda in jo pretvori v izbirnik"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Ustvarili:"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Spletna stran"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Program je objavljen brez VSAKERŠNE GARANCIJE.\n"
+"Več o tem je zapisanega v <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">Splošnem javnem dovoljenju GNU, različice 2 ali višje</a></span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "O programu"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Prilagodi velikost učinka prosojnosti ozadja"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Najmanjša prosojnost"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Največja prosojnost"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Nalepka številk"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Začasno pokaže številko programa na ikoni, kar se sklada s tipkovno "
+"bližnjico."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Pokaži izbirnik, če je trenutno skrit"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Pri uporabi samodejnega skrivanja, se izbirnik pokaže za kratek čas ob "
+"sproženju tipkovne bližnjice."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Tipkovna bližnjica za možnosti z goraj"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Skladnja: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Časovni zamik skrivanja [s]"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Pokaže izbirnik ob prehodu miške oziroma ob dotiku robu zaslona."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Samodejno skrivanje"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Potisni za prikaz: zahteva potisk v rob za prikaz izbirnika"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Omogoči v celozaslonskem načinu"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Pokaži izbirnik za nujna obvestila"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Pokaže izbirnik ko ni v napoto oknom programom."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Izmikanje oknom"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Vsem oknom"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Le oknom programov v žarišču"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Le razpetim oknom"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Vedno na vrhu"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Trajanje animacije [s]"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Časovni zamik prikaza [s]"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Prag pritiska"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Pokaži priljubljene programe"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Pokaži predogled odprtih oken"

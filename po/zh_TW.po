@@ -1,0 +1,843 @@
+# Traditional Chinese translation of dash-to-dock-plus
+# Copyright (C) 2013 micheleg
+# This file is distributed under the same license as the dash-to-dock-plus package.
+# Cheng-Chia Tseng <pswo10680@gmail.com>, 2017
+# WhiredPlanck <whiredplanck[at]outlook.com>, 2023
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2023-06-06 18:15+0800\n"
+"Last-Translator: WhiredPlanck <whiredplanck[at]outlook.com>\n"
+"Language-Team: Chinese (Traditional) <>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.3.1\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "主螢幕："
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "次螢幕 "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "右側"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "左側"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "自訂智慧型自動隱藏"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "重設預設值"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "遵循GNOME 多工處理的應用程式切換設定。"
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "顯示 Dock 和應用程式數量"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "自訂滑鼠中鍵行為"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "自訂執行中指示器"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "自訂不透明度"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dock"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "取消固定"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "固定到 Dock"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s 正在更新，請稍後再試"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s正在更新中…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "所有視窗"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "新視窗"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "使用整合式顯示卡啟動"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "使用獨立顯示卡啟動"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "應用詳情"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "結束"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "退出 %d Windows"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "設定"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s，需要注意"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s、%d 未讀通知"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s、%d%% 已完成"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "掛載"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "卸載"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "弹出"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "掛載“%s”失敗"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "卸載“%s”失敗"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "弹出“%s”失敗"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "掛載操作已在進行中"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "卸載操作已在進行中"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "弹出操作已在進行中"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "顯示桌面"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "復原Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "垃圾桶"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "清空垃圾桶"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "啟動“%s”失敗"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "媒體播放器"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "未知標題"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "上一個"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "暫停"
+
+#: media.js:2524
+msgid "Next"
+msgstr "下一個"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "定位"
+
+#: media.js:2662
+msgid "Play"
+msgstr "播放"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr "當設定為最小化時，雙點滑鼠可將應用程式的所有視窗最小化。"
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift+滑鼠點按 動作"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "擡升視窗"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "最小化視窗"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "啟動新實體"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "在視窗之間循環"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "最小化或概覽"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "顯示視窗預覽"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "最小化或顯示預覽"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "聚焦或顯示預覽"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "聚焦或顯示程式分覽"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "聚焦、最小化或顯示預覽"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "聚焦、最小化或顯示程式分覽"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "滑鼠中鍵的行為。"
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "滑鼠中鍵動作"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Shift+滑鼠中鍵的行為。"
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift+滑鼠中鍵動作"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "啟用 Unity7 類平滑背光項目"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "應用高光效果。"
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "使用主色調"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "自訂指示器樣式"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "色彩"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "邊框色彩"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "邊框寬度"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Dock 顯示於"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "在所有顯示器顯示"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "螢幕上的位置"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "下面"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "上面"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr "當 Dock 遮到目前應用程式的視窗時隱藏。可調整更多細部設定。"
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "智慧型自動隱藏"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Dock 大小限制"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "面板模式：延伸到螢幕邊緣"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "將圖示居中"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "圖示大小限制"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "固定圖示大小：捲動滑鼠以揭開其他圖示"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "預覽大小比例"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "位置與大小"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "顯示執行中應用程式"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "顯示執行中應用程式"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "獨立工作區"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "在當前工作區中顯示緊急視窗"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "獨立顯示器"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "保持焦點視窗在 Dash 中始終可見"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr "若停用，這些設定值可從 gnome-tweak-tool 或擴充套件網站存取。"
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "顯示 <i>應用程式</i> 圖示"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "移動到 Dock 開頭"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "讓 <i>顯示應用程式</i> 有動畫"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "使用面板模式時將 <i>顯示應用</i> 放到 Dock 的邊緣"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "顯示垃圾桶"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "媒體播放器啟動器"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr "選擇媒體播放器啟動器是否顯示為正方形、圓形或停用。"
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "顯示方形"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "顯示圓形"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "停用"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "忽略影片播放器"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "忽略瀏覽器"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "顯示卷宗和裝置"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "僅顯示已掛載"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "包括網路卷宗"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "從檔案管理器中分離顯示卷宗、裝置和回收站視窗"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "搖動緊急應用程式"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "懸停行為"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "選擇將滑鼠懸停在應用程式圖示上時顯示的內容。"
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "也顯示預覽"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "僅顯示應用程式工具提示"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "不顯示任何內容"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "顯示圖示角標"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr "啟用時應用圖示會顯示通知計數器和進度條（如果使用了 Unity API）"
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "顯示未讀通知數量"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "使用應用提供計數器替代通知計數器"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "啟動器"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr "啟用 Super+(0-9) 作為啟用 App 的快捷鍵。這也可以搭配 Shift 和 Ctrl 使用。"
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "使用鍵盤快捷鍵啟用 App"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "點按執行中應用程式圖示時的行為。"
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "點按動作"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "最小化"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "捲動應用程式圖示時的行為。"
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "捲動動作"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "在圖示上不會生效，因為已啟用「固定圖示大小」。"
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "什麼都不做"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "切換工作區"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "行為"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "透過縮小邊框間距及邊框半徑來節省空間。"
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "縮小 Dash"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "強制邊緣直角"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "啟動時顯示概覽"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr "不自訂即代表將 Dock 與預設 GNOME 主題整合。或者可以啟用下方的特定選項。"
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "使用內建主題"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "自訂視窗計數器的指示器"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "預設"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "圓點"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "方框"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "小槓線"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "長段線"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "實心"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "現代"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "二進位制"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "點"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "設定 Dash 的背景色彩。"
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "自訂 Dash 色彩"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "調整 Dash 的背景不透明度。"
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "固定"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "動態"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "不透明"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr "模糊停靠列、停靠按鈕、視窗預覽和彈出視窗後面的內容。從 GNOME Shell 51 開始可用。"
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "模糊效果（GNOME 51 及更高版本）"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "外觀"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "版本："
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "將 Dash 移出概覽轉變成 Dock"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "作者"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "網頁"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">本程式「絕無任何擔保」。\n"
+"請見 <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU 通用公眾授權第 2 版，或後續版本</a> 深入瞭解更多細節。</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "關於"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "自訂最低與最高不透明值"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "最小化不透明度"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "最大化不透明度"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "數字覆層"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "暫時在圖示上顯示應用程式數量，對應到快捷鍵。"
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "若隱藏時顯示 Dock"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr "若使用自動隱藏，則觸發快捷鍵時 Dock 會出現一段時間。"
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "上述選項的快捷鍵"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "語法：<Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "隱藏等候時間"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "滑鼠停駐在螢幕邊緣時顯示 Dock。"
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "自動隱藏"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "推擠才顯示：需要一些壓力才會顯示 Dock"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "在全螢幕模式啟用"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "有緊急通知時顯示 Dock"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "在 Dock 不會遮到應用程式視窗時顯示。"
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "躲避視窗"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "所有視窗"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "僅聚焦中的應用程式視窗"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "僅最大化的視窗"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "總在頂端"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "動畫時間長度"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "顯示等候秒數"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "壓力閾值"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "顯示喜愛的應用程式"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "顯示開啟視窗的預覽"
+
+#~ msgid "Adaptive"
+#~ msgstr "動態"
+
+#~ msgid "Show a dot for each windows of the application."
+#~ msgstr "為應用程式的每個視窗顯示圓點。"
+
+#~ msgid "0.000"
+#~ msgstr "0.000"

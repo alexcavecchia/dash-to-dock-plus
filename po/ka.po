@@ -1,0 +1,855 @@
+# Georgian translation for dashtodockplus.
+# Copyright (C) 2026 dashtodockplus's authors.
+# This file is distributed under the same license as the dashtodockplus package.
+# Ekaterine Papava <papava.e@gtu.ge>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dashtodockplus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2026-02-23 15:25+0100\n"
+"Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "ძირითადი ეკრანი: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "დამხმარე ეკრანი "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "მარჯვენა"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "მარცხენა"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "ავტოდამალვის მორგება"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "ნაგულისხმევზე ჩამოყრა"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "მიჰყვება GNOME Multitasking-ის აპლიკაციების გადართვის პარამეტრს."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "აპლიკაციის ნომრების ჩვენება"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "შუა წკაპის ქცევის მორგება"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "გაშვებული პროგრამის მაჩვენებლების მორგება"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "გაუმჭვირვალობის მორგება"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "დოკი"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "მოხსნა"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "დოკზე მიმაგრება"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "მიმდინარეობს %s-ის განახლება. მოგვიანებით სცადეთ"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "მიმდინარეობს “%s”-ის განახლება…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "ყველა ფანჯარა"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "ახალი ფანჯარა"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "ჩაშენებული ვიდეობარათით გაშვება"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "დისკრეტული ვიდეობარათით გაშვება"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "აპის დეტალები"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "გასვლა"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "%d ფანჯრიდან გასვლა"
+msgstr[1] "%d ფანჯრიდან გასვლა"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "მორგება"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, საჭიროებს ყურადღებას"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d წაუკითხავი შეტყობინება"
+msgstr[1] "%s, %d წაუკითხავი შეტყობინებები"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% სრული"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "მიმაგრება"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "მოხსნა"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "გამოღება"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "\"%s\"-ის დამაგრება ჩავარდა"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "\"%s\"-ის მოხსნა ჩავარდა"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "\"%s\"-ის გამოღება ჩავარდა"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "მიმაგრების ოპერაცია უკვე მიმდინარეობს"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "მოხსნის ოპერაცია უკვე მიმდინარეობს"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "ამოღების ოპერაცია უკვე მიმდინარეობს"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "დესკტოპის ჩვენება"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Windows-ის აღდგენა"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "ნაგვის ყუთი"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "ნაგვის ყუთის დაცარიელება"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "%s-ის გაშვების შეცდომა"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "მედია ფლეერი"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "უცნობი სათაური"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "წინა"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "პაუზა"
+
+#: media.js:2524
+msgid "Next"
+msgstr "შემდეგი"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "ძიება"
+
+#: media.js:2662
+msgid "Play"
+msgstr "დაკვრა"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"როცა დაყენებულია ჩაკეცვაზე, ორმაგი წკაპი აპლიკაციის ყველა ფანჯარას ჩაკეცავს."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift+წკაპის ქმედება"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "ფანჯრის აწევა"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "ფანჯრის ჩაკეცვა"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "ახალი გაშვებული ასლის გაშვება"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "წრიული გადართვა ფანჯრებში"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "ჩაკეცვა, ან მიმოხილვა"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "ფანჯრის მინიატურების ჩვენება"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "ჩაკეცვა, ან მინიატურების ჩვენება"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "ფოკუსი, ან მინიატურების ჩვენება"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "აპის ფანჯრების ფოკუსი, ან მიმოხილვა"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "ფოკუსი, ჩაკეცვა, ან მინიატურების ჩვენება"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "ფოკუსი, მინიმიზაცია და აპის ფანჯრების მიმოხილვა"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "შუა წკაპის ქცევის მორგება."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "შუა-წკაპის ქმედება"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "ქცევა Shift+შუაწკაპისთვის."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift+შუაწკაპის ქმედება"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Unity7-ის მსგავსი გამოკვეთილი ელემენტების ჩართვა"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "სიპრიალის ეფექტის გამოყენება."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "დომინანტი ფერის გამოყენება"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "მაჩვენებლის სტილის მორგება"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "ფერი"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "საზღვრის ფერი"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "საზღვრის სიგანე"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "დოკის ჩვენება რაზე"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "ყველა ეკრანზე ჩვენება"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "მდებარეობა ეკრანზე"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "ქვემო"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "ზედა"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"დოკის დამალვა, როცა ის მიმდინარე აპლიკაციის ფანჯარას ეფარება. ასევე "
+"ხელმისაწვდომია უფრო დაწვრილებითი პარამეტრებიც."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "ჭკვიანი ავტოდამალვა"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "დოკის ზომის ეფექტი"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "პანელის რეჟიმი: გაფართოება ეკრანის წიბომდე"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "ხატულების ცენტრში მოთავსება"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "ხატულას ზომის ლიმიტი"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "სიქსირებული ხატულას ზომა: გადაახვიეთ სხვა ხატულების გამოსაჩენად"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "მინიატურის ზომის მასშტაბი"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "მდებარეობა და ზომა"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "ამაგრებული აპლიკაციების ჩვენება"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "გაშვებული აპლიკაციების ჩვენება"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "სამუშაო სივრცეების იზოლაცია"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "გადაუდებელი ფანჯრების ჩვენება მიმდინარე სამუშაო სივრცის დამოუკიდებლად"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "ეკრანების იზოლაცია"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "ფოკუსის მქონე აპლიკაცია ყოველთვის ხილული იქნება დოკზე"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"თუ გამორთულია, ეს პარამეტრები წვდომადია gnome-tweak-tool-იდან, ან აპლიკაციის"
+" საიტიდან."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "<i>აპლიკაციის</i> ხატულას ჩვენება"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "დოკის დასაწყისში გადატანა"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "<i>აპლიკაციების ჩვენების</i> ანიმაცია"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"<i>აპლიკაციების ჩვენების</i> მოთავსება დოკის წიბოში პანელის რეჟიმის "
+"გამოყენებისას"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "ნაგვის ყუთის ჩვენება"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "მედია ფლეერის გამშვები"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"აირჩიეთ მედია ფლეიერის გამშვები ნაჩვენები იყოს კვადრატად, წრედ ან გამორთული."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "კვადრატის ჩვენება"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "მრგვალის ჩვენება"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "გამორთვა"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "ვიდეო პლეერების იგნორირება"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "ბრაუზერების იგნორირება"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "ტომებისა და მოწყობილობების ჩვენება"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "მხოლოდ, თუ მიმაგრებულია"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "ქსელური ტომების ჩასმა"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr ""
+"ტომების, მოწყობილობებისა და ნაგვის ყუთის ფანჯრების იზოლაცია ფაილების "
+"მმართველიდან"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "გადაუდებელი აპლიკაციების შენჯღრევა"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "ჰოვერის ქცევა"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "აირჩიეთ, რა უნდა აჩვენოთ აპლიკაციის ხატულაზე მაუსის გადატანისას."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "ასევე აჩვენე გადახედვა"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "მხოლოდ აპლიკაციის ინსტრუმენტების ჩვენება"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "არაფერი აჩვენე"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "ხატულას ემბლემების ჩვენება"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"როცა ჩართულია, აპლიკაციის ხატულები გაფრთხილებების რაოდენობას და "
+"მიმდინარეობის ზოლებს აჩვენებნ (თუ გამოიყენება Unity-ის API)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "წაუკითხავი შეტყობინებების რაოდენობის ჩვენება"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "აპლიკაციის მოწოდებული მთვლელი გადაფარავს გაფრთხილებების მთვლელს"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "გამშვებები"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Super+(0-0) მალსახმობების გამოყენება აპების გასააქტიურებლად. ისინი Shift და "
+"Ctrl ღილაკთან ერთადაც შეგიძლიათ, გამოიყენოთ."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "კლავიატურის მალსახმობების გამოყენება აპლიკაციების გასააქტიურებლად"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "ქცევა გაშვებული აპლიკაციის ხატულაზე დაწკაპუნებისას."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "წკაპის ქმედება"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "ჩაკეცვა"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "ქცევა აპლიკაციის ხატულაზე გადახვევისას."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "გადახვევის ქმედება"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "არ იმუშავებს ხატულებზე, რადგან ჩართულია „ხატის ფიქსირებული ზომა“."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "არაფრის გაკეთება"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "სამუშაო სივრცის გადართვა"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "ქცევა"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "ადგილის შენარჩუნება შევსებისა და საზღვრის რადიუსის შემცირებით."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "დოკის შევიწროვება"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "ნაძალადევი სწორი კუთხე"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "მიმოხილვის ჩვენება გაშვებისას"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"რამდენიმე ცვლილება დოკის GNOME-ის ნაგულისხმევ თემაში ინტეგრაციისთვის. "
+"სპეციფიკური პარამეტრების ჩართვა ქვემოთ შეგიძლიათ."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "ჩაშენებული თემის გამოყენება"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "ფანჯრის მთვლელის მაჩვენებლების მროგება"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "წერტილები"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "კვარატები"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "ტირეები"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "დაყოფილი"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "მყარი"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "ხაზი წერტილებით"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "მეტრო"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "ორობითი"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "წერტილი"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "დოკის ფონის ფერის დაყენება"
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "დოკის ფერის მორგება"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "დოკის ფონის გაუმჭვირვალობის მროგება."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "ფიქსირებული"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "დინამიკური"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "გაუმჭვირვალობა"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"დაბინდეთ შიგთავსი დოკის, დოკის ღილაკების, ფანჯრების გადახედვისა და ამომხტარი"
+" ფანჯრების უკან. ხელმისაწვდომია GNOME Shell 51-დან."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "დაბინდვის ეფექტი (GNOME 51 და მოგვიანებით)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "გარეგნობა"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "ვერსია: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "გადართავს პანელს გადახედვის რეჟიმიდან დოკზე"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "ავტორი"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "ვებ-გვერდი"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">ამ პროგრამას აბსოლუტურად არანაირი გარანტია არ მოჰყვება.\n"
+"დეტალებისთვის იხილეთ <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2, ან უფრო ახალი</a>.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "შესახებ"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "მინიმალური და მაქსიმალური გაუმჭვირვალობის დონის მორგება"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "მინიმალური გაუმჭვირვალობა"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "მაქსიმალური გაუმჭვირვალობა"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "ციფრების გადაფარვა"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"აპლიკაციის ნომრების დროებით ჩვენება ხატულების მალსახმობების დაჭერისას."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "დოკის ჩვენება, თუ ის დამალულია"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"თუ გამოიყენება ავტოდამალვა, დოკი ცოტა ხნით გამოჩნდება მალსახმობის დაჭერისას."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "მალსახმობი ზემო პარამეტრებისთვის"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "სინტაქსი: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "დამალვის დაყოვნება (წმ)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "დოკის ჩვენება თაგუნას კურსორის ეკრანის წიბოზე გაჩერებისას."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "ავტომატური დამალვა"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "საჩვენებლად დაჭერა: დაჭერის მოთხოვნა დოკის საჩვენებლად"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "ჩართვა სრულეკრანიან რეჟიმში"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "დოკის ჩვენება გადაუდებელი შეტყობინებებისთვის"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "დოკის ჩვენება, როცა ის აპლიკაციის ფანჯრებს არ ეფარება."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "ფანჯრების აცილება"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "ყველა ფანჯარა"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "მხოლოდ ფოკუსის მქონე აპლიკაციის ფანჯრები"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "მხოლოდ მთელ ეკრანზე გაშლილი ფანჯრები"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "ყოველთვის ყველა ფანჯარაზე ზემოდან"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "ანიმაციის ხანგრძლივობა (წმ)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "ჩვენების დრო (წმ)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "დაწოლის ზღვარი"
+
+#~ msgid "Dash"
+#~ msgstr "პანელი"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "ღია ფანჯრების მინიატურის ჩვენება"

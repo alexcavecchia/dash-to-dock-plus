@@ -1,0 +1,862 @@
+# Swedish translation for dash-to-dock-plus.
+# Copyright © 2020 dash-to-dock-plus's COPYRIGHT HOLDER
+# This file is distributed under the same license as the dash-to-dock-plus package.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2016.
+# Morgan Antonsson <morgan.antonsson@gmail.com>, 2020.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2025-04-13 13:56+0200\n"
+"Last-Translator: Morgan Antonsson <morgan.antonsson@gmail.com>\n"
+"Language-Team: \n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Primär skärm: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Sekundär skärm "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Höger"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Vänster"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Anpassning av intelligent automatiskt döljande"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Återställ till standardvärden"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Följer GNOME Multitaskings programväxlingsinställning."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Visa docka och programnummer"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Anpassa mellanklicksbeteende"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Anpassa körningsindikatorer"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Anpassa opacitet"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Docka"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Lösgör"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Fäst i dockan"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s uppdateras, försök igen senare"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s uppdateras…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Alla fönster"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Nytt fönster"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Starta med integrerat grafikkort"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Starta med dedikerat grafikkort"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Appdetaljer"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Avsluta"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Stäng %d fönster"
+msgstr[1] "Stäng %d fönster"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Inställningar"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, behöver uppmärksamhet"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d oläst meddelande"
+msgstr[1] "%s, %d olästa aviseringar"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% komplett"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Montera"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Avmontera"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Mata ut"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Det gick inte att montera \"%s\""
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Det gick inte att avmontera \"%s\""
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Det gick inte att mata ut \"%s\""
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Montering pågår redan"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Avmontering pågår redan"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Utmatning pågår redan"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Visa skrivbordet"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Återställ Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Papperskorg"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Töm papperskorgen"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Det gick inte att starta “%s”"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Mediaspelare"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Okänd titel"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Tidigare"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Paus"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Nästa"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Söka"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Spela upp"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Då inställd till minimera så minimerar dubbelklick alla fönster för "
+"programmet."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Skift+klick-åtgärd"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Höj fönster"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimera fönster"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Starta ny instans"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Växla mellan fönster"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimera eller visa översikt"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Visa förhandsgranskningar av fönster"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimera eller visa förhandsgranskningar"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Fokusera eller visa förhandsgranskningar"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Fokusera eller sprid ut programfönster"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Fokusera, minimera eller visa förhandsgranskningar"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Fokusera, minimera eller sprid ut programfönster"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Beteende för mellanklick."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Åtgärd för mellanklick"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Beteende för skift+mellanklick."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Åtgärd för skift+mellanklick"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Aktivera bakgrundsbelysta blanka knappar"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Tillämpa glans-effekt."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Använd dominerande färg"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Anpassa indikatorstil"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Färg"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Kantfärg"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Kantbredd"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Visa dockan på"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Visa på alla skärmar"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Position på skärmen"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Nederkant"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Överkant"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Dölj dockan då den är i vägen för ett fönster för det aktuella programmet. "
+"Mer förfinade inställningar finns tillgängliga."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Intelligent automatiskt döljande"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Storleksgräns för docka"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Panelläge: sträck ut till skärmkanten"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Placera ikoner i mitten"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Storleksgräns för ikoner"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Fast ikonstorlek: rulla för att visa dolda ikoner"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Förhandsgranskningens skalning"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Position och storlek"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Visa fästade program"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Visa körande program"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Visa endast arbetsytans fönster"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Visa brådskande fönster även på aktuell arbetsyta"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Visa endast skärmens fönster"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Visa alltid den fokuserade applikationen i snabbstartspanelen"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Om inaktiverad är dessa inställningar tillgängliga från justeringsverktyg "
+"eller webbplatsen för utökningar."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Visa <i>Program</i>-ikon"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Flytta till början av dockan"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animera <i>Visa program</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Placera <i>Visa applikationer</i> i en av dockans ändar när panelläget "
+"används"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Visa papperskorgen"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Mediaspelares startprogram"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Välj om mediaspelarens startprogram ska visas som en kvadrat, en cirkel "
+"eller inaktiverad."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Visa fyrkant"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Visa rund"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Inaktivera"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignorera videospelare"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorera webbläsare"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Visa volymer och enheter"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Endast om den är monterad"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Inkludera nätverksvolymer"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Isolera volymer, enheter och papperskorgen från filhanteraren"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Skaka brådskande applikationer"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Hover beteende"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "Välj vad som ska visas när du håller muspekaren över en programikon."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Visa förhandsgranskning också"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Visa endast applikationsverktygstips"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Visa ingenting"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Visa ikonemblem"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"När de är aktiverade visar programikoner aviseringsräknare och "
+"förloppsindikatorer (om Unitys API används)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Visa antalet olästa aviseringar"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Applikationers egna räknare åsidosätter aviseringsräknarna"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Programstartare"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Använd Super+(0-9) som tangentbordsgenvägar för att aktivera program. De kan"
+" även användas tillsammans med skift- och ctrl-tangenterna."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Använd tangentbordsgenvägar för att aktivera program"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Beteende då ikonen för ett körande program klickas."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Klickåtgärd"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimera"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Beteende vid rullning över programikon."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Rullåtgärd"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "Fungerar inte över ikoner eftersom \"Fast ikonstorlek\" är aktiverat."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Gör ingenting"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Byt arbetsyta"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Beteende"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Spara utrymme genom att minska utfyllnad och kantradie."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Krymp snabbstartspanelen"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Tvinga räta hörn"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Visa översiktsvyn vid start"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Några anpassningar för att integrera dockan med GNOME:s standardtema. "
+"Alternativt kan specifika alternativ aktiveras nedan."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Använd inbyggt tema"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Anpassa räknare för öppna fönster"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Standard"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Prickar"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Kvadrater"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Streck"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Segment"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Solid"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Binär"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Punkt"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Ställ in bakgrundsfärg för snabbstartspanelen."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Anpassa färgen för snabbstartspanelen"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Justera opacitet för bakgrunden till snabbstartspanelen."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Fast"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dynamisk"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Opacitet"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Sudda ut innehållet bakom dockan, dockningsknappar, fönsterförhandsvisningar"
+" och popup-fönster. Tillgänglig från GNOME Shell 51 och framåt."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Oskärpa effekt (GNOME 51 och senare)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Utseende"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "version: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr ""
+"Flyttar snabbstartspanelen från översiktsvyn och förvandlar den till en "
+"docka"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Skapat av"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Webbsida"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Detta program kommer HELT UTAN GARANTI.\n"
+"Se <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 eller senare</a> för detaljer.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Om"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Anpassa minsta och högsta värden för opacitet"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Minsta opacitet"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Högsta opacitet"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Nummermarkeringar"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Visa tillfälligt programmens tangentbordsgenvägsnummer ovanpå dess ikoner."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Visa dockan om den är dold"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Om automatiskt döljande är aktiverat kommer dockan att synas tillfälligt när"
+" tangentbordsgenvägen triggas."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Tangentbordsgenväg för alternativen ovan"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Syntax: <Skift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Tidsgräns för att dölja (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Visa dockan genom att flytta muspekaren till skärmkanten."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Dölj automatiskt"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Tryck för att visa: kräv tryck för att visa dockan"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Aktivera i helskärmsläge"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Visa docka för brådskande aviseringar"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Visa dockan då den inte är i vägen för programfönster."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Undvik fönster"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Alla fönster"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Endast fokuserade programs fönster"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Endast maximerade fönster"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Alltid överst"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Animationens varaktighet (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Tidsgräns för att visa (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Tröskelvärde för tryck"
+
+#~ msgid "Dash"
+#~ msgstr "Snabbstartspanel"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Visa förhandsgranskningar av öppna fönster"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Visa favoritprogram"

@@ -1,0 +1,858 @@
+# Hungarian translation for dash-to-dock-plus.
+# Copyright (C) 2017, 2022, 2023 Free Software Foundation, Inc.
+# This file is distributed under the same license as the dash-to-dock-plus package.
+#
+# Balázs Úr <ur.balazs at fsf dot hu>, 2017, 2022, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: dash-to-dock-plus master\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2023-09-25 09:45+0200\n"
+"Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 23.04.3\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Elsődleges kijelző: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Másodlagos kijelző"
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Jobbra"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Balra"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Intelligens automatikus elrejtés személyre szabása"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Visszaállítás az alapértékekre"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Követi a GNOME Multitasking alkalmazásváltási beállítását."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "A dokk és az alkalmazás számainak megjelenítése"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Középső kattintás viselkedésének személyre szabása"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Futásjelzők személyre szabása"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Átlátszatlanság személyre szabása"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dokk"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Kibontás"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Rögzítés a dokkhoz"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s frissül, próbálkozzon újra később"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s frissítés alatt van…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Összes ablak"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Új ablak"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Indítsa el az integrált grafikus kártyával"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Indítsa el a Discrete Graphics Card segítségével"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Alkalmazás részletei"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Kilépés"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Lépjen ki az %d ablakból"
+msgstr[1] "Lépjen ki a %d Windowsból"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Beállítások"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, figyelmet igényel"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d olvasatlan értesítés"
+msgstr[1] "%s, %d olvasatlan értesítések"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% kész"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Csatolás"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Leválasztás"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Kiadás"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Nem sikerült a(z) „%s” csatolása"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Nem sikerült a(z) „%s” leválasztása"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Nem sikerült a(z) „%s” kiadása"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "A csatolási művelet már folyamatban van"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "A leválasztási művelet már folyamatban van"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "A kiadási művelet már folyamatban van"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Asztal megjelenítése"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Windows visszaállítása"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Kuka"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Kuka ürítése"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "A „%s” indítása nem sikerült"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Médialejátszó"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Ismeretlen cím"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Előző"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Szünet"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Következő"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Keress"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Lejátszás"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Ha minimalizálásra van állítva, akkor a dupla kattintás az alkalmazás összes"
+" ablakát minimalizálja."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift + kattintás művelet"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Ablak előre hozása"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Ablak minimalizálása"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Új példány indítása"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Ablakok körbeléptetése"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimalizálás vagy áttekintés"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Ablakelőnézetek megjelenítése"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimalizálás vagy ablakelőnézetek megjelenítése"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Fókuszálás vagy előnézetek megjelenítése"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Fókuszálás vagy az alkalmazás terjesztése"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Fókuszálás, minimalizálás vagy előnézetek megjelenítése"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Fókuszálás, minimalizálás vagy az alkalmazás terjesztése"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "A középső kattintás viselkedése."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Középső kattintás művelet"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "A Shift + középső kattintás viselkedése."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift + középső kattintás művelet"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Unity7 szerű fényes háttérvilágítású elemek engedélyezése"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Fényes hatás alkalmazása."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Uralkodó szín használata"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Jelző stílusának személyre szabása"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Szín"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Szegély színe"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Szegély szélessége"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "A dokk megjelenítése"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Megjelenítés az összes monitoron"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Elhelyezkedés a képernyőn"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Lent"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Fent"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"A dokk elrejtése, ha az aktuális alkalmazás ablakát akadályozza. További "
+"finombeállítások is elérhetők."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Intelligens automatikus elrejtés"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Dokk méretkorlátja"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Panel mód: kiterjesztés a képernyő széléig"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Ikonok elhelyezése középre"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Ikon méretkorlátja"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Rögzített ikonméret: görgetés egyéb ikonok felfedéséhez"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Előnézet méretskálája"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Elhelyezkedés és méret"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Kitűzött alkalmazások megjelenítése"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Futó alkalmazások megjelenítése"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Munkaterületek elkülönítése"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Sürgős ablakok megjelenítése az aktuális munkaterület ellenére"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Monitorok elkülönítése"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "A fókuszált alkalmazás maradjon mindig látható a dashen"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Ha le van tiltva, akkor ezek a beállítások elérhetők a GNOME finomhangoló "
+"eszközből vagy a kiegészítők weboldaláról."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "<i>Alkalmazások</i> ikon megjelenítése"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Áthelyezés a dokk elejére"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "<i>Alkalmazások megjelenítésének</i> animálása"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Az <i>Alkalmazások megjelenítésének</i> elhelyezése a dokk szélére panel mód"
+" használatakor"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Kuka megjelenítése"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Médialejátszó indító"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Válassza ki, hogy a médialejátszó indítója négyzetként, körként vagy "
+"letiltva jelenjen-e meg."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Négyzet megjelenítése"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Kerek megjelenítése"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Letiltás"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Figyelmen kívül hagyja a videólejátszókat"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "A böngészők figyelmen kívül hagyása"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Kötetek és eszközök megjelenítése"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Csak ha csatolva van"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Tartalmazza a hálózati köteteket"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr ""
+"A kötetek, az eszközök és a kuka ablakainak elkülönítése a fájlkezelőtől"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Sürgős alkalmazások ide-oda mozgatása"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Lebegő viselkedés"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr ""
+"Válassza ki, hogy mit jelenítsen meg, amikor egy alkalmazásikonra rámutat."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Mutasd az előnézetet is"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Csak az alkalmazás elemleírásának megjelenítése"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Ne mutasson semmit"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Ikonok emblémáinak megjelenítése"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Ha engedélyezve van, akkor az alkalmazás ikonjai értesítésszámlálókat és "
+"folyamatsávokat jelenítenek meg (Unity API használatakor)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Olvasatlan értesítések számának megjelenítése"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr ""
+"Az alkalmazás által biztosított számláló felülírja az értesítések "
+"számlálóját"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Indítók"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Szuper + (0-9) engedélyezése gyorsbillentyűként az alkalmazások "
+"aktiválásához. Használható a Shift és a Ctrl billentyűkkel együtt is."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Gyorsbillentyűk használata az alkalmazások aktiválásához"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Viselkedés egy futó alkalmazás ikonjára való kattintáskor."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Kattintás művelet"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimalizálás"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Viselkedés egy alkalmazás ikonján való görgetéskor."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Görgetési művelet"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "Nem működik az ikonokon, mert a \"Rögzített ikonméret\" engedélyezve van."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Ne csináljon semmit"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Munkaterület váltása"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Viselkedés"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Helymegtakarítás a kitöltés és a szegély sugarának csökkentésével."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "A dash zsugorítása"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Egyenes sarok kényszerítése"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Áttekintés megjelenítése az indításkor"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Néhány személyre szabás célja, hogy integrálja a dokkot az alapértelmezett "
+"GNOME témába. Alternatív esetben bizonyos beállítások engedélyezhetők lent."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Beépített téma használata"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Ablakszámláló jelzőinek személyre szabása"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Alapértelmezett"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Pontok"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Négyzetek"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Szaggatott vonalak"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Darabolt"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Tömör"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Bináris"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Pont"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "A dash háttérszínének beállítása."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "A dash színének személyre szabása"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "A dash háttér átlátszatlanságának finomhangolása."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Rögzített"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dinamikus"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Átlátszatlanság"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Homályosítsa el a dokkoló, a dokkológombok, az ablak előnézeti képei és az "
+"előugró ablakok mögötti tartalmat. GNOME Shell 51-től elérhető."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Elmosódás (GNOME 51 és újabb)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Megjelenés"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "verzió: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Áthelyezi a dasht az áttekintőn kívülre egy dokká alakítva azt"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Létrehozta"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Weboldal"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Ehhez a programhoz SEMMILYEN GARANCIA NEM JÁR.\n"
+"Nézze meg a <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html \">GNU General Public License 2. vagy későbbi verzióját</a> a részletekért.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Névjegy"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Legkisebb és legnagyobb átlátszatlansági értékek személyre szabása"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Legkisebb átlátszatlanság"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Legnagyobb átlátszatlanság"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Szám rátét"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Az alkalmazás számainak átmeneti megjelenítése az ikonok fölött a "
+"gyorsbillentyűnek megfelelően."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "A dokk megjelenítése, ha el van rejtve"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Az automatikus elrejtés használatakor a dokk meg fog jelenni egy rövid ideig"
+" a gyorsbillentyű megnyomásakor."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Gyorsbillentyű a fenti beállításokhoz"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Szintaxis: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Elrejtési időkorlát (mp)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "A dokk megjelenítése a képernyő szélére történő egér rámutatással."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Automatikus elrejtés"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Nyomás a megjelenítéshez: nyomást igényel a dokk megjelenítéséhez"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Engedélyezés teljes képernyős módban"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "A dokk megjelenítése a sürgős értesítéseknél"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "A dokk megjelenítése, ha nem akadályozza az alkalmazás ablakait."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Ablakok kikerülése"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Összes ablak"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Csak a fókuszált alkalmazások ablakai"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Csak a maximalizált ablakok"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Mindig felül"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Animáció időtartama (mp)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Megjelenítési időkorlát (mp)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Nyomás küszöbszintje"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Nyitott ablakok előnézeteinek megjelenítése"

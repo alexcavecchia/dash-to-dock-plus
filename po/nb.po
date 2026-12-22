@@ -1,0 +1,852 @@
+# Norwegian Bokmål translation for Dash To Dock Plus.
+# Copyright (C) 2018 Michele
+# This file is distributed under the same license as the dash-to-dock-plus package.
+# Harald H. <harald@fsfe.org>, 2018.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2018-03-02 11:02+0100\n"
+"Last-Translator: Harald H. <harald@fsfe.org>\n"
+"Language-Team: \n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 1.8.7.1\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Primær monitor: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Sekundærskjerm"
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Høyre"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Venstre"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Tilpass intelligent autoskjul"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Tilbakestill til standard"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "Følger innstillingen for appbytte i GNOME Multitasking."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Vis dokk og programnumre"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Tilpass oppførsel for mellomklikk"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Tilpass kjørende indikatorer"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Tilpass gjennomsiktighet"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dokk"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Løsne"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Fest til dokken"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s oppdateres, prøv igjen senere"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s blir oppdatert..."
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Alle vinduer"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Nytt vindu"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Start med integrert grafikkort"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Start med diskret grafikkort"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Appdetaljer"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Avslutt"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "Avslutt %d-vinduet"
+msgstr[1] "Avslutt %d Windows"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Innstillinger"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, trenger oppmerksomhet"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d ulest varsling"
+msgstr[1] "%s, %d uleste varsler"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% fullført"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Monter"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Demonter"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Løs ut"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "Kunne ikke montere «%s»"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "Kunne ikke demontere «%s»"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "Kunne ikke løse ut \"%s\""
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Monteringsoperasjon er allerede i gang"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Avmonteringsoperasjon pågår allerede"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Utstøtingsoperasjon pågår allerede"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Vis skrivebord"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Gjenopprett Windows"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Søppel"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Tøm søppel"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "Kunne ikke starte «%s»"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Mediespiller"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Ukjent tittel"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Tidligere"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Pause"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Neste"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Søke"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Spill av"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Når satt til minimer vil dobbeltklikking minimere alle åpne instanser av "
+"programmet."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Handling for Shift + klikk"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Fremhev vindu"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Minimer vindu"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Åpne ny instans"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Veksle mellom vinduer"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Minimer eller oversikt"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Vis forhåndsvisning"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Minimer eller vis forhåndsvisninger"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Fokuser eller vis forhåndsvisninger"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Fokus eller appspredning"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Fokuser, minimer eller vis forhåndsvisninger"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Fokuser, minimer eller appspredning"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Oppførsel for mellomklikk."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Mellomklikk"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Oppførsel for Shift + mellomklikk."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift + mellomklikk"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Aktiver Unity7-lignende bakgrunnsglans"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Påfør blank effekt."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Bruk dominerende farge"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Tilpass indikatorstil"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Farge"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Kantfarge"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Kantbredde"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Vis dokken på"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Vis på alle skjermer"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Skjermposisjon"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Bunn"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Topp"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Skjul dokken når den forstyrrer et aktivt programvindu. Flere innstillinger "
+"er tilgjengelig."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Intelligent autoskjul"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Maks dokkstørrelse"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Panelmodus: strekker seg til skjermkanten"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Plasser ikoner i midten"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Ikonstørrelse"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Fast ikonstørrelse: rull for vise andre ikoner"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Forhåndsvisning størrelse skala"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Posisjon og størrelse"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Vis festede apper"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Vis kjørende programmer"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Isoler arbeidsområder"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Vis hastevinduer til tross for gjeldende arbeidsområde"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Isoler skjermer"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Hold den fokuserte applikasjonen alltid synlig i dash"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Om deaktivert er disse innstillingene tilgjengelig i gnome-tweak-tool eller "
+"på nettsiden for utvidelser."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "Vis <i>programmer</i> ikon"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Flytt på begynnelsen av kaien"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "Animere <i>Vis programmer</i>"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "Sett <i>Vis applikasjoner</i> i en dockkant når du bruker panelmodus"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Vis søppelbøtte"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Mediaspillerstarter"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Velg om mediespillerstarteren skal vises som en firkant, en sirkel eller "
+"deaktivert."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Vis firkant"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Vis rund"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Deaktiver"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Ignorer videospillere"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Ignorer nettlesere"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Vis volumer og enheter"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Kun hvis den er montert"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Inkluder nettverksvolumer"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "Isoler volumer, enheter og søppelvinduer fra filbehandleren"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Vri på hastesøknader"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Hover oppførsel"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "Velg hva som skal vises når du holder markøren over et programikon."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Vis også forhåndsvisning"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Vis kun applikasjonsverktøytips"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Vis ingenting"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Vis ikoner emblemer"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Når aktivert vil applikasjonsikoner vise varslingstellere og "
+"fremdriftslinjer (hvis Unity API brukes)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Vis antall uleste varsler"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Programlevert teller overstyrer varslingstelleren"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Utløsere"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Bruk Super+(0-9) som snarvei for å aktivere apper. Den kan også brukes i "
+"kombinasjon med Shift og Ctrl."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Bruk tastatursnarveier for å åpne apper"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Oppførsel når du klikker på ikonet for et åpent program."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Klikkhandling"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Minimer"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Oppførsel ved rulling over et programikon."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Rullehandling"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "Fungerer ikke over ikoner fordi \"Fast ikonstørrelse\" er aktivert."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Ikke gjør noe"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Bytt arbeidsområde"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Oppførsel"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Spar plass ved å redusere utfylling og kant-radius."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Krymp dash"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Tving rett hjørne"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Vis oversikt ved oppstart"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Enkelte tilpasninger som forsøker å integrere dokken med det standard GNOME-"
+"temaet. Alternativt kan bestemte valg aktiveres nedenfor."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Bruk innebygget tema"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Tilpass vinduenes nummer-indikatorer"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Standard"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Prikker"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Firkanter"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Streker"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Segmentert"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Solid"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Metro"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Binær"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Prikk"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Avgjør bakgrunnsfargen."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Tilpass fargen"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Justere bakgrunnens gjennomsiktighet."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Fast"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Dynamisk"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Gjennomsiktighet"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Uskarp innholdet bak dokken, dock-knapper, forhåndsvisninger av vinduer og "
+"popup-vinduer. Tilgjengelig fra GNOME Shell 51 og utover."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Uskarphet-effekt (GNOME 51 og nyere)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Utseende"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "versjon: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Flytter dash ut av oversikten og omformer den til en dokk"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Laget av"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Nettside"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Dette programmet leveres med ABSOLUTT INGEN GARANTI.\n"
+"Se <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, versjon 2 eller senere</a> for detaljer.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Om"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Tilpass verdier for minimum og maks gjennomsiktighet"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Minimum gjennomsiktighet"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Maksimum gjennomsiktighet"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Nummerert overlag"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "Midlertidig vis programnummer over ikoner, som svarer til snarveien."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Vis dokken om den er skjult"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Om autoskjul er i bruk vil dokken vises en kort stund når snarveien utløses."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Snarvei for valgene ovenfor"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Syntaks: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Skjuleperiode (s)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Vis dokken når musepekeren holdes langs skjermkanten."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Autoskjul"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Dytt for å vise: krev et økt trykk for å vise dokken"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Aktiver i fullskjermmodus"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Vis dock for hastevarsler"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Vis dokken når den ikke forstyrrer programvinduer."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Smett unna vinduer"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Alle vinduer"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Kun fokuserte programvinduer"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Kun maksimerte programvinduer"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Alltid på topp"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Animasjonsvarighet (s)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Visningslengde (s)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Trykkterskel"
+
+#~ msgid "Show favorite applications"
+#~ msgstr "Vis favorittprogrammer"
+
+#~ msgid "Adaptive"
+#~ msgstr "Adaptiv"

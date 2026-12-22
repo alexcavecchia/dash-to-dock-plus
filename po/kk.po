@@ -1,0 +1,861 @@
+# Kazakh translation for dashtodockplus.
+# Copyright (C) 2026 THE dashtodockplus's COPYRIGHT HOLDER
+# This file is distributed under the same license as the dashtodockplus package.
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2026-02-12 23:03+0500\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
+"Language-Team: Kazakh <kk_KZ@googlegroups.com>\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.8\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "Негізгі монитор: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "Қосымша монитор "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "Оң жақ"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "Сол жақ"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "Ақылды автоматты жасыруды баптау"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "Әдепкі қалпына келтіру"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr ""
+"GNOME Көп тапсырманың Қолданбаларды ауыстыру параметріне сәйкес келеді."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Докты және қолданба нөмірлерін көрсету"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "Ортаңғы шерту әрекетін баптау"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "Орындалып тұрған индикаторларды баптау"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "Мөлдірлікті баптау"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Док"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "Бекітуден босату"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Докқа бекіту"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s жаңартылуда, кейінірек қайталап көріңіз"
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s жаңартылып жатыр…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "Барлық терезелер"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "Жаңа терезе"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "Кірістірілген графикалық картаны қолданып жөнелту"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "Дискретті графикалық картаны қолданып жөнелту"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "Қолданба мәліметтері"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "Шығу"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "%d терезеден шығу"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "Баптаулар"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, назар аудару керек"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d оқылмаған хабарландырулар"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% аяқталды"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "Тіркеу"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "Тіркеуден шығару"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "Шығару"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "“%s” тіркеу сәтсіз аяқталды"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "“%s” тіркеуден шығару сәтсіз аяқталды"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "“%s” шығару сәтсіз аяқталды"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "Тіркеу әрекеті орындалып жатыр"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "Тіркеуден шығару әрекеті орындалып жатыр"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "Шығару әрекеті орындалып жатыр"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "Жұмыс үстелін көрсету"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Windows жүйесін қалпына келтіру"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "Қоқыс шелегі"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "Қоқыс шелегін тазарту"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "“%s” жөнелту сәтсіз аяқталды"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "Медиа ойнатқыш"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "Белгісіз тақырып"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "Алдыңғы"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "Кідірту"
+
+#: media.js:2524
+msgid "Next"
+msgstr "Келесі"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "Іздеу"
+
+#: media.js:2662
+msgid "Play"
+msgstr "Ойнату"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr ""
+"Қайыруға орнатылғанда, екі рет шерту қолданбаның барлық терезелерін "
+"қайырады."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift+шерту әрекеті"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "Терезені алдыңғы көрініске шығару"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "Терезені қайыру"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "Жаңа данасын жөнелту"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "Терезелер арасында ауысу"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "Қайыру немесе шолу"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "Терезе алдын ала қарауын көрсету"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "Қайыру немесе алдын ала қарауды көрсету"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "Фокусқа алу немесе алдын ала қарауды көрсету"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "Фокусқа алу немесе қолданбаларды жаю"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "Фокусқа алу, қайыру немесе алдын ала қарауды көрсету"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "Фокусқа алу, қайыру немесе қолданбаларды жаю"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "Ортаңғы шертудің мінез-құлығы."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "Ортаңғы шерту әрекеті"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Shift+ортаңғы шертудің мінез-құлығы."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift+ортаңғы шерту әрекеті"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Unity7 сияқты жылтыр артқы жарығы бар элементтерді іске қосу"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "Жылтыр эффектіні іске асыру."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "Басым түсті қолдану"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "Индикатор стилін баптау"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "Түс"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "Жиек түсі"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "Жиек ені"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Докты келесіде көрсету"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "Барлық мониторларда көрсету"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "Экрандағы орны"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "Төменде"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "Жоғарыда"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr ""
+"Ағымдағы қолданбаның терезесіне кедергі келтірген кезде докты жасыру. Егжей-"
+"тегжейлі баптаулар қолжетімді."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "Ақылды автоматты жасыру"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Док өлшемінің шегі"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "Панель режимі: экран жиегіне дейін созу"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "Таңбашаларды ортаға орналастыру"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "Таңбаша өлшемінің шегі"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "Бекітілген таңбаша өлшемі: басқа таңбашаларды көру үшін айналдыру"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "Алдын ала қарау өлшемінің масштабы"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "Орналасуы және өлшемі"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "Бекітілген қолданбаларды көрсету"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "Орындалып тұрған қолданбаларды көрсету"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "Жұмыс орындарын оқшаулау"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "Маңызды терезелерді ағымдағы жұмыс орнына қарамастан көрсету"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "Мониторларды оқшаулау"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Фокустағы қолданбаны Dash ішінде әрқашан көрінетін қылып сақтау"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr ""
+"Егер сөндірілсе, бұл баптауларға gnome-tweak-tool немесе кеңейту веб-"
+"сайтынан қол жеткізуге болады."
+
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "<i>Қолданбалар</i> таңбашасын көрсету"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Доктың басына жылжыту"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "<i>Қолданбаларды көрсету</i> анимациясы"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr ""
+"Панель режимін пайдалану кезінде <i>Қолданбаларды көрсету</i> түймесін "
+"доктың жиегіне орналастыру"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "Қоқыс шелегін көрсету"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "Медиа ойнатқышты іске қосу құралы"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr ""
+"Медиа ойнатқышты іске қосу құралының шаршы, шеңбер немесе өшірілген түрінде "
+"көрсетілетінін таңдаңыз."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "Шаршыны көрсету"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "Дөңгелек көрсету"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "Өшіру"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "Бейне ойнатқыштарды елемеу"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "Браузерлерді елемеу"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "Томдарды және құрылғыларды көрсету"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "Тек тіркелген болса"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "Желілік томдарды қосу"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr ""
+"Файлдар басқарушысынан томдарды, құрылғыларды және қоқыс терезелерін "
+"оқшаулау"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "Маңызды қолданбаларды шайқау"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "Жүгіру әрекеті"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "Қолданба белгішесін апарған кезде не көрсетілетінін таңдаңыз."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "Алдын ала қарауды да көрсетіңіз"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "Тек қолданбаның кеңестерін көрсету"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "Ештеңені көрсетпе"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "Таңбаша эмблемаларын көрсету"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr ""
+"Іске қосылған кезде қолданба таңбашалары хабарландыру есептегіштерін және "
+"прогресс жолақтарын көрсетеді (егер Unity API қолданылса)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "Оқылмаған хабарландырулар санын көрсету"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "Қолданба ұсынатын есептегіш хабарландыру есептегішін алмастырады"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "Жөнелткіштер"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr ""
+"Қолданбаларды белсендіру үшін Super+(0-9) жарлықтарын іске қосу. Оны Shift "
+"және Ctrl пернелерімен бірге де пайдалануға болады."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "Қолданбаларды белсендіру үшін пернетақта жарлықтарын қолдану"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "Жұмыс істеп тұрған қолданба таңбашасына шерткен кездегі мінез-құлқы."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "Шерту әрекеті"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "Қайыру"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "Қолданба таңбашасында айналдыру кезіндегі мінез-құлқы."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "Айналдыру әрекеті"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr ""
+"Белгішелермен жұмыс істемейді, себебі \"Бекітілген белгіше өлшемі\" қосулы."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "Ештеңе істемеу"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "Жұмыс орнын ауыстыру"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "Мінез-құлығы"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "Ішкі шегіністер мен жиек радиусын азайту арқылы орынды үнемдеу."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Dash-ты кішірейту"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "Тік бұрыштарды мәжбүрлеу"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "Іске қосылғанда шолуды көрсету"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr ""
+"Докты әдепкі GNOME темасымен біріктіруге арналған бірнеше баптаулар. Немесе "
+"төменде арнайы опцияларды іске қосуға болады."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "Кірістірілген теманы қолдану"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "Терезелер есептегішінің индикаторларын баптау"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "Бастапқы"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "Нүктелер"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "Шаршылар"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "Сызықшалар"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "Сегменттелген"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Тұтас"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "Метро"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "Екілік"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "Нүкте"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Dash үшін фон түсін орнату."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Dash түсін баптау"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Dash фон мөлдірлігін реттеу."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "Бекітілген"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "Динамикалық"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "Мөлдірлік"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr ""
+"Док, қондыру түймелері, терезені алдын ала қарау және қалқымалы терезелердің"
+" артындағы мазмұнды бұлдыратыңыз. GNOME Shell 51 бастап қол жетімді."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "Бұлыңғыр эффект (GNOME 51 және одан кейінгі)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "Сыртқы түрі"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "нұсқасы: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Dash-ты шолудан шығарып, оны докқа айналдырады"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "Жасаған"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "Веб-беті"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">Бұл бағдарлама ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады. "
+"Толығырақ <a href=\"https://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html\">GNU General Public License, 2 нұсқасы немесе одан "
+"кейінгісі</a> ішінен қараңыз.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "Осы туралы"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "Ең төменгі және ең жоғарғы мөлдірлік мәндерін баптау"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "Ең төменгі мөлдірлік"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "Ең жоғарғы мөлдірлік"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "Нөмірлерді қабаттастыру"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr ""
+"Жарлыққа сәйкес келетін қолданба нөмірлерін таңбашалардың үстінен уақытша "
+"көрсету."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Егер жасырылған болса, докты көрсету"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr ""
+"Егер автоматты жасыру қолданылса, жарлық іске қосылғанда док қысқа уақытқа "
+"пайда болады."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "Жоғарыдағы опцияларға арналған жарлық"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "Синтаксис: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "Жасыру күту уақыты (с)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "Тышқанды экран жиегіне апарғанда докты көрсету."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "Автоматты жасыру"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "Көрсету үшін итеру: докты көрсету үшін қысым қажет"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "Толық экран режимінде іске қосу"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "Маңызды хабарландырулар үшін докты көрсету"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "Қолданба терезелеріне кедергі келтірмесе, докты көрсету."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "Терезелерден жалтару"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "Барлық терезелер"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "Тек фокустағы қолданбаның терезелері"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "Тек жайылған терезелер"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "Әрқашан үстінде"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "Анимация ұзақтығы (с)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "Көрсету күту уақыты (с)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "Қысым табалдырығы"
+
+#~ msgid "Dash"
+#~ msgstr "Dash"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "Ашық терезелердің алдын ала қарауын көрсету"

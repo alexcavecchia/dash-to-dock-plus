@@ -1,0 +1,841 @@
+# Dash To Dock Plus master ko.po
+# Copyright (C) 2024 Dash To Dock Plus COPYRIGHT HOLDER
+# This file is distributed under the same license as the Dash To Dock Plus package.
+# Byoungchan Lee <byoungchan.lee@gmx.com>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash To Dock Plus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:56-0300\n"
+"PO-Revision-Date: 2024-04-22 07:15+0900\n"
+"Last-Translator: Byoungchan Lee <byoungchan.lee@gmx.com>\n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#. TRANSLATORS: This will be followed by Display Name - Connector.
+#: prefs.js:387
+msgid "Primary monitor: "
+msgstr "주 모니터: "
+
+#. TRANSLATORS: Followed by monitor index, Display Name - Connector.
+#: prefs.js:393
+msgid "Secondary monitor "
+msgstr "보조 모니터 "
+
+#: prefs.js:444 Settings.ui:597
+msgid "Right"
+msgstr "오른쪽"
+
+#: prefs.js:445 Settings.ui:569
+msgid "Left"
+msgstr "왼쪽"
+
+#: prefs.js:500
+msgid "Intelligent autohide customization"
+msgstr "지능적인 자동 숨김 사용자 정의"
+
+#: prefs.js:508 prefs.js:863 prefs.js:922
+msgid "Reset to defaults"
+msgstr "기본값으로 재설정"
+
+#: prefs.js:667
+msgid "Follows GNOME Multitasking's Application Switching setting."
+msgstr "GNOME 멀티태스킹의 애플리케이션 전환 설정을 따릅니다."
+
+#: prefs.js:855
+msgid "Show dock and application numbers"
+msgstr "Dock 및 응용프로그램 번호 표시"
+
+#: prefs.js:914
+msgid "Customize middle-click behavior"
+msgstr "가운데 클릭 동작 사용자 정의"
+
+#: prefs.js:1011
+msgid "Customize running indicators"
+msgstr "실행 표시기 사용자 정의"
+
+#: prefs.js:1131 Settings.ui:2398
+msgid "Customize opacity"
+msgstr "불투명도 사용자 정의"
+
+#. TRANSLATORS: this is the name of the dock area on
+#. the ctrl+alt+tab a11y switch.
+#: docking.js:1580
+msgid "Dock"
+msgstr "Dock"
+
+#: docking.js:3011 appIcons.js:1488
+msgid "Unpin"
+msgstr "고정 해제"
+
+#: docking.js:3011 appIcons.js:1494
+msgid "Pin to Dock"
+msgstr "Dock에 고정"
+
+#: appIcons.js:534
+#, javascript-format
+msgid "%s is updating, try again later"
+msgstr "%s 업데이트 중입니다. 나중에 다시 시도해 주세요."
+
+#: appIcons.js:1411
+#, javascript-format
+msgid "%s is being updated…"
+msgstr "%s 업데이트 중…"
+
+#: appIcons.js:1421
+msgid "All Windows"
+msgstr "모든 창"
+
+#: appIcons.js:1441
+msgid "New Window"
+msgstr "새 창"
+
+#: appIcons.js:1460
+msgid "Launch using Integrated Graphics Card"
+msgstr "내장 그래픽 카드를 사용해 시작"
+
+#: appIcons.js:1461
+msgid "Launch using Discrete Graphics Card"
+msgstr "외장 그래픽 카드를 사용해 시작"
+
+#: appIcons.js:1506 appIcons.js:1532
+msgid "App Details"
+msgstr "앱 세부정보"
+
+#: appIcons.js:1561 appIcons.js:1575 Settings.ui:84 Settings.ui:156
+#: Settings.ui:228
+msgid "Quit"
+msgstr "종료"
+
+#: appIcons.js:1578
+#, javascript-format
+msgid "Quit %d Window"
+msgid_plural "Quit %d Windows"
+msgstr[0] "%d 창 종료"
+
+#: appIcons.js:1861
+msgid "Dash To Dock Plus"
+msgstr "Dash To Dock Plus"
+
+#: appIcons.js:1863
+msgid "Settings"
+msgstr "설정"
+
+#. TRANSLATORS: This is the name of a dash item while the number
+#. overlay is shown, %d is the number of the hot key that launches
+#. the app and %s is the name of the app
+#: appIcons.js:1959
+#, javascript-format
+msgid "%d: %s"
+msgstr "%d: %s"
+
+#. TRANSLATORS: %s is the name of an app requesting attention.
+#: appIcons.js:1964
+#, javascript-format
+msgid "%s, needs attention"
+msgstr "%s, 주의가 필요합니다"
+
+#. TRANSLATORS: This is the accessible name for an app icon with
+#. unread notifications.
+#. %s is the name of the app, potentially including the overlay
+#. number, and %d the number of unread notifications.
+#: appIcons.js:1972
+#, javascript-format
+msgid "%s, %d unread notification"
+msgid_plural "%s, %d unread notifications"
+msgstr[0] "%s, %d 읽지 않은 알림"
+
+#. TRANSLATORS: %s is the app name and %d is its progress percentage.
+#: appIcons.js:1979
+#, javascript-format
+msgid "%s, %d%% complete"
+msgstr "%s, %d%% 완료"
+
+#: locations.js:543
+msgid "Mount"
+msgstr "마운트"
+
+#: locations.js:545
+msgid "Unmount"
+msgstr "언마운트"
+
+#: locations.js:547
+msgid "Eject"
+msgstr "꺼내기"
+
+#: locations.js:607
+#, javascript-format
+msgid "Failed to mount “%s”"
+msgstr "%s을(를) 마운트하지 못했습니다"
+
+#: locations.js:612
+#, javascript-format
+msgid "Failed to unmount “%s”"
+msgstr "%s을(를) 언마운트하지 못했습니다"
+
+#: locations.js:617
+#, javascript-format
+msgid "Failed to eject “%s”"
+msgstr "%s을(를) 꺼내지 못했습니다"
+
+#: locations.js:630
+msgid "Mount operation already in progress"
+msgstr "마운트 작업이 이미 진행 중입니다"
+
+#: locations.js:635
+msgid "Unmount operation already in progress"
+msgstr "언마운트 작업이 이미 진행 중입니다"
+
+#: locations.js:640
+msgid "Eject operation already in progress"
+msgstr "꺼내기 작업이 이미 진행 중입니다"
+
+#: locations.js:789 locations.js:823 Settings.ui:1237
+msgid "Show Desktop"
+msgstr "데스크탑 표시"
+
+#: locations.js:823
+msgid "Restore Windows"
+msgstr "Windows 복원"
+
+#: locations.js:985
+msgid "Trash"
+msgstr "휴지통"
+
+#: locations.js:1026
+msgid "Empty Trash"
+msgstr "휴지통 비우기"
+
+#: locations.js:1296
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "%s을(를) 시작하지 못했습니다"
+
+#: media.js:438 media.js:784
+msgid "Media player"
+msgstr "미디어 플레이어"
+
+#: media.js:2138 media.js:2639
+msgid "Unknown title"
+msgstr "알 수 없는 제목"
+
+#: media.js:2516
+msgid "Previous"
+msgstr "이전"
+
+#: media.js:2520 media.js:2662
+msgid "Pause"
+msgstr "일시정지"
+
+#: media.js:2524
+msgid "Next"
+msgstr "다음"
+
+#: media.js:2541
+msgid "Seek"
+msgstr "탐색"
+
+#: media.js:2662
+msgid "Play"
+msgstr "재생"
+
+#: Settings.ui:41
+msgid ""
+"When set to minimize, double clicking minimizes all the windows of the "
+"application."
+msgstr "최소화로 설정하면, 더블 클릭으로 응용프로그램의 모든 창을 최소화합니다."
+
+#: Settings.ui:59
+msgid "Shift+Click action"
+msgstr "Shift+클릭 동작"
+
+#: Settings.ui:73 Settings.ui:145 Settings.ui:217 Settings.ui:1871
+msgid "Raise window"
+msgstr "창 맨 위로 이동"
+
+#: Settings.ui:74 Settings.ui:146 Settings.ui:218
+msgid "Minimize window"
+msgstr "창 최소화"
+
+#: Settings.ui:75 Settings.ui:147 Settings.ui:219 Settings.ui:1873
+msgid "Launch new instance"
+msgstr "새 인스턴스 시작"
+
+#: Settings.ui:76 Settings.ui:148 Settings.ui:220 Settings.ui:1874
+#: Settings.ui:1976
+msgid "Cycle through windows"
+msgstr "창 순환"
+
+#: Settings.ui:77 Settings.ui:149 Settings.ui:221 Settings.ui:1875
+msgid "Minimize or overview"
+msgstr "창 최소화 또는 개요"
+
+#: Settings.ui:78 Settings.ui:150 Settings.ui:222 Settings.ui:1876
+msgid "Show window previews"
+msgstr "창 미리보기 표시"
+
+#: Settings.ui:79 Settings.ui:151 Settings.ui:223 Settings.ui:1877
+msgid "Minimize or show previews"
+msgstr "창 최소화 또는 미리보기 표시"
+
+#: Settings.ui:80 Settings.ui:152 Settings.ui:224 Settings.ui:1878
+msgid "Focus or show previews"
+msgstr "창 포커스 또는 미리보기 표시"
+
+#: Settings.ui:81 Settings.ui:153 Settings.ui:225 Settings.ui:1879
+msgid "Focus or app spread"
+msgstr "창 포커스 또는 앱 스프레드"
+
+#: Settings.ui:82 Settings.ui:154 Settings.ui:226 Settings.ui:1880
+msgid "Focus, minimize or show previews"
+msgstr "창 포커스, 최소화 또는 미리보기 표시"
+
+#: Settings.ui:83 Settings.ui:155 Settings.ui:227 Settings.ui:1881
+msgid "Focus, minimize or app spread"
+msgstr "창 포커스, 최소화 또는 앱 스프레드"
+
+#: Settings.ui:113
+msgid "Behavior for Middle-Click."
+msgstr "가운데 클릭 시의 동작."
+
+#: Settings.ui:131
+msgid "Middle-Click action"
+msgstr "가운데 클릭 행동"
+
+#: Settings.ui:185
+msgid "Behavior for Shift+Middle-Click."
+msgstr "Shift+가운데 클릭 시의 동작."
+
+#: Settings.ui:203
+msgid "Shift+Middle-Click action"
+msgstr "Shift+가운데 클릭 행동"
+
+#: Settings.ui:305
+msgid "Enable Unity7 like glossy backlit items"
+msgstr "Unity7과 유사한 글로시 백라이트 항목 사용"
+
+#: Settings.ui:318
+msgid "Apply glossy effect."
+msgstr "광택 효과 적용."
+
+#: Settings.ui:330
+msgid "Use dominant color"
+msgstr "주도되는 색 사용"
+
+#: Settings.ui:355
+msgid "Customize indicator style"
+msgstr "인디케이터 스타일 사용자 정의"
+
+#: Settings.ui:381
+msgid "Color"
+msgstr "색상"
+
+#: Settings.ui:401
+msgid "Border color"
+msgstr "테두리 색상"
+
+#: Settings.ui:421
+msgid "Border width"
+msgstr "테두리 너비"
+
+#: Settings.ui:502
+msgid "Show the dock on"
+msgstr "Dock 을 다음에 표시"
+
+#: Settings.ui:523
+msgid "Show on all monitors"
+msgstr "모든 모니터에 표시"
+
+#: Settings.ui:559
+msgid "Position on screen"
+msgstr "화면상의 위치"
+
+#: Settings.ui:578
+msgid "Bottom"
+msgstr "하단"
+
+#: Settings.ui:587
+msgid "Top"
+msgstr "상단"
+
+#: Settings.ui:642
+msgid ""
+"Hide the dock when it obstructs a window of the current application. More "
+"refined settings are available."
+msgstr "현재 응용프로그램의 창을 가리는 경우 Dock을 숨깁니다. 세부 설정이 가능합니다."
+
+#: Settings.ui:659
+msgid "Intelligent autohide"
+msgstr "지능적 자동 숨김"
+
+#: Settings.ui:735
+msgid "Dock size limit"
+msgstr "Dock 크기 제한"
+
+#: Settings.ui:757
+msgid "Panel mode: extend to the screen edge"
+msgstr "패널 모드: 화면 가장자리까지 확장"
+
+#: Settings.ui:769
+msgid "Place icons to the center"
+msgstr "아이콘을 중앙에 배치"
+
+#: Settings.ui:794
+msgid "Icon size limit"
+msgstr "아이콘 크기 제한"
+
+#: Settings.ui:820
+msgid "Fixed icon size: scroll to reveal other icons"
+msgstr "고정된 아이콘 크기: 스크롤하여 다른 아이콘 표시"
+
+#: Settings.ui:848
+msgid "Preview size scale"
+msgstr "미리보기 크기 스케일"
+
+#: Settings.ui:890
+msgid "Position and size"
+msgstr "위치 및 크기"
+
+#: Settings.ui:940
+msgid "Show pinned applications"
+msgstr "고정된 응용프로그램 표시"
+
+#: Settings.ui:977
+msgid "Show running applications"
+msgstr "실행 중인 응용프로그램 표시"
+
+#: Settings.ui:987
+msgid "Isolate workspaces"
+msgstr "워크스페이스를 고립"
+
+#: Settings.ui:1000
+msgid "Show urgent windows despite current workspace"
+msgstr "현재 워크스페이스에 관계없이 긴급한 창 표시"
+
+#: Settings.ui:1013
+msgid "Isolate monitors"
+msgstr "모니터를 고립"
+
+#: Settings.ui:1053
+msgid "Keep the focused application always visible in the dash"
+msgstr "Dash에서 항상 포커스된 응용프로그램을 보이게 유지"
+
+#: Settings.ui:1090
+msgid ""
+"If disabled, these settings are accessible from gnome-tweak-tool or the "
+"extension website."
+msgstr "비활성화된 경우, 이러한 설정은 gnome-tweak-tool 또는 확장 프로그램 웹 사이트에서 접근할 수 있습니다."
+
+# Translators note: Original string is "Show <i>Applications</i> icon",
+# but it should be "<i>Show Applications</i> icon",
+# because it is a name of the application.
+# Other labels italize <i>Show Applications</i> as well, so it should be
+# consistent.
+#: Settings.ui:1107
+msgid "Show <i>Applications</i> icon"
+msgstr "<i>앱 표시</i> 아이콘"
+
+#: Settings.ui:1118
+msgid "Move at beginning of the dock"
+msgstr "Dock의 시작 부분으로 이동"
+
+#: Settings.ui:1139
+msgid "Animate <i>Show Applications</i>"
+msgstr "<i>앱 표시</i> 애니매이션 사용"
+
+#: Settings.ui:1160
+msgid "Put <i>Show Applications</i> in a dock edge when using Panel mode"
+msgstr "패널 모드 사용 시 <i>앱 표시</i>를 Dock 가장자리에 놓기"
+
+#: Settings.ui:1200
+msgid "Show trash can"
+msgstr "휴지통 표시"
+
+#: Settings.ui:1264
+msgid "Media player launcher"
+msgstr "미디어 플레이어 런처"
+
+#: Settings.ui:1277
+msgid ""
+"Choose whether the media player launcher is shown as a square, a circle, or "
+"disabled."
+msgstr "미디어 플레이어 실행기를 사각형, 원 또는 비활성화로 표시할지 선택합니다."
+
+#: Settings.ui:1296
+msgid "Show square"
+msgstr "사각형 표시"
+
+#: Settings.ui:1297
+msgid "Show round"
+msgstr "원형 표시"
+
+#: Settings.ui:1298
+msgid "Disable"
+msgstr "비활성화"
+
+#: Settings.ui:1336
+msgid "Ignore video players"
+msgstr "비디오 플레이어 무시"
+
+#: Settings.ui:1373
+msgid "Ignore browsers"
+msgstr "브라우저 무시"
+
+#: Settings.ui:1410
+msgid "Show volumes and devices"
+msgstr "볼륨 및 장치 표시"
+
+#: Settings.ui:1420
+msgid "Only if mounted"
+msgstr "마운트된 경우에만"
+
+#: Settings.ui:1433
+msgid "Include network volumes"
+msgstr "네트워크 볼륨 포함"
+
+#: Settings.ui:1473
+msgid "Isolate volumes, devices and trash windows from file manager"
+msgstr "파일 관리자에서 볼륨, 장치 및 휴지통 창을 고립"
+
+#: Settings.ui:1510
+msgid "Wiggle urgent applications"
+msgstr "긴급 응용 프로그램 흔들림"
+
+#: Settings.ui:1537
+msgid "Hover behavior"
+msgstr "호버 동작"
+
+#: Settings.ui:1550
+msgid "Choose what to show when hovering an application icon."
+msgstr "애플리케이션 아이콘 위에 마우스를 올려 놓을 때 표시할 내용을 선택하세요."
+
+#: Settings.ui:1569
+msgid "Show preview as well"
+msgstr "미리보기도 표시"
+
+#: Settings.ui:1570
+msgid "Show only application tooltip"
+msgstr "응용 프로그램 도구 설명만 표시"
+
+#: Settings.ui:1571
+msgid "Show nothing"
+msgstr "아무것도 표시하지 않음"
+
+#: Settings.ui:1609
+msgid "Show icons emblems"
+msgstr "아이콘 엠블럼 표시"
+
+#: Settings.ui:1622
+msgid ""
+"When enabled application icons will show notification counters and progress-"
+"bars (if Unity API is used)."
+msgstr "활성화되면 응용프로그램 아이콘에 알림 카운터 및 진행률 표시(Unity API를 사용하는 경우)."
+
+#: Settings.ui:1637
+msgid "Show the number of unread notifications"
+msgstr "읽지 않은 알림의 숫자 표시"
+
+#: Settings.ui:1658
+msgid "Application-provided counter overrides the notifications counter"
+msgstr "응용 프로그램에서 제공하는 카운터가 알림 카툰터를 덮어씁니다"
+
+#: Settings.ui:1685
+msgid "Launchers"
+msgstr "런처"
+
+#: Settings.ui:1725
+msgid ""
+"Enable Super+(0-9) as shortcuts to activate apps. It can also be used "
+"together with Shift and Ctrl."
+msgstr "Super+(0-9)를 단축키로 사용하여 응용 프로그램을 활성화합니다. Shift 및 Ctrl과 함께 사용할 수도 있습니다."
+
+#: Settings.ui:1744
+msgid "Use keyboard shortcuts to activate apps"
+msgstr "키보드 단축키를 사용하여 응용 프로그램 활성화"
+
+#: Settings.ui:1820
+msgid "Behaviour when clicking on the icon of a running application."
+msgstr "실행 중인 응용 프로그램 아이콘을 클릭할 때의 동작."
+
+#: Settings.ui:1838
+msgid "Click action"
+msgstr "클릭 행동"
+
+#: Settings.ui:1872
+msgid "Minimize"
+msgstr "줄이기"
+
+#: Settings.ui:1926
+msgid "Behaviour when scrolling on the icon of an application."
+msgstr "응용 프로그램 아이콘을 스크롤 할 때의 동작."
+
+#: Settings.ui:1944
+msgid "Scroll action"
+msgstr "스크롤 행동"
+
+#: Settings.ui:1958
+msgid "Won't work over icons because 'Fixed icon size' is enabled."
+msgstr "'고정 아이콘 크기'가 활성화되어 있으므로 아이콘에서는 작동하지 않습니다."
+
+#: Settings.ui:1975
+msgid "Do nothing"
+msgstr "아무것도 하지 않음"
+
+#: Settings.ui:1977
+msgid "Switch workspace"
+msgstr "워크스페이스 전환"
+
+#: Settings.ui:2005
+msgid "Behavior"
+msgstr "동작"
+
+#: Settings.ui:2055
+msgid "Save space reducing padding and border radius."
+msgstr "패딩과 테두리 반지름을 줄여 공간을 절약합니다."
+
+#: Settings.ui:2071
+msgid "Shrink the dash"
+msgstr "Dash 축소"
+
+#: Settings.ui:2101
+msgid "Force straight corner"
+msgstr "직사각형 모서리 강제"
+
+#: Settings.ui:2131
+msgid "Show overview on startup"
+msgstr "시작할 때 개요 표시"
+
+#: Settings.ui:2173
+msgid ""
+"Few customizations meant to integrate the dock with the default GNOME theme."
+" Alternatively, specific options can be enabled below."
+msgstr "기본 GNOME 테마와 통합하기 위한 몇 가지 사용자 정의. 또는 아래에서 특정 옵션을 활성화할 수 있습니다."
+
+#: Settings.ui:2191
+msgid "Use built-in theme"
+msgstr "내부 테마 사용"
+
+#: Settings.ui:2233
+msgid "Customize windows counter indicators"
+msgstr "창 카운터 표시기 사용자 정의"
+
+#: Settings.ui:2266 Settings.ui:2431
+msgid "Default"
+msgstr "기본"
+
+#: Settings.ui:2267
+msgid "Dots"
+msgstr "점"
+
+#: Settings.ui:2268
+msgid "Squares"
+msgstr "정사각형"
+
+#: Settings.ui:2269
+msgid "Dashes"
+msgstr "대시"
+
+#: Settings.ui:2270
+msgid "Segmented"
+msgstr "분할된"
+
+#: Settings.ui:2271
+msgid "Solid"
+msgstr "Solid"
+
+#: Settings.ui:2272
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: Settings.ui:2273
+msgid "Metro"
+msgstr "메트로"
+
+#: Settings.ui:2274
+msgid "Binary"
+msgstr "이진"
+
+#: Settings.ui:2275
+msgid "Dot"
+msgstr "점"
+
+#: Settings.ui:2308
+msgid "Set the background color for the dash."
+msgstr "Dash의 배경 색상을 설정합니다."
+
+#: Settings.ui:2326
+msgid "Customize the dash color"
+msgstr "Dash의 색상 사용자 정의"
+
+#: Settings.ui:2382
+msgid "Tune the dash background opacity."
+msgstr "Dash의 배경 투명도를 조정합니다."
+
+#: Settings.ui:2432
+msgid "Fixed"
+msgstr "고정된"
+
+#: Settings.ui:2433
+msgid "Dynamic"
+msgstr "동적"
+
+#: Settings.ui:2457
+msgid "Opacity"
+msgstr "투명도"
+
+#: Settings.ui:2495
+msgid ""
+"Blur the content behind the dock, dock buttons, window previews and popups. "
+"Available from GNOME Shell 51 onwards."
+msgstr "도크 뒤의 콘텐츠, 도크 버튼, 창 미리보기 및 팝업을 흐리게 처리합니다. GNOME Shell 51부터 사용 가능합니다."
+
+#: Settings.ui:2513
+msgid "Blur effect (GNOME 51 and later)"
+msgstr "흐림 효과(GNOME 51 이상)"
+
+#: Settings.ui:2550
+msgid "Appearance"
+msgstr "외형"
+
+#: Settings.ui:2589
+msgid "version: "
+msgstr "버전: "
+
+#: Settings.ui:2604
+msgid "Moves the dash out of the overview transforming it in a dock"
+msgstr "Dash를 개요에서 이동하여 Dock으로 변환"
+
+#: Settings.ui:2618
+msgid "Created by"
+msgstr "만든 사람"
+
+#: Settings.ui:2631
+msgid "Webpage"
+msgstr "웹 페이지"
+
+#: Settings.ui:2642
+msgid ""
+"<span size=\"small\">This program comes with ABSOLUTELY NO WARRANTY.\n"
+"See the <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU General Public License, version 2 or later</a> for details.</span>"
+msgstr ""
+"<span size=\"small\">이 프로그램은 어떠한 형태의 보증도 제공되지 않습니다.\n"
+"자세한 내용은 <a href=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html\">GNU 일반 공중 사용 허가서, 버전 2 또는 이후</a>를 참조하십시오.</span>"
+
+#: Settings.ui:2655
+msgid "About"
+msgstr "정보"
+
+#: Settings.ui:2713
+msgid "Customize minimum and maximum opacity values"
+msgstr "투명도 최소/최대 값의 조정"
+
+#: Settings.ui:2735
+msgid "Minimum opacity"
+msgstr "최소 투명도"
+
+#: Settings.ui:2765
+msgid "Maximum opacity"
+msgstr "최대 투명도"
+
+#: Settings.ui:2846
+msgid "Number overlay"
+msgstr "번호 오버레이"
+
+#: Settings.ui:2858
+msgid ""
+"Temporarily show the application numbers over the icons, corresponding to "
+"the shortcut."
+msgstr "일시적으로 단축키에 해당하는 아이콘 위에 응용프로그램 번호를 표시합니다."
+
+#: Settings.ui:2904
+msgid "Show the dock if it is hidden"
+msgstr "Dock이 숨겨져 있으면 표시"
+
+#: Settings.ui:2915
+msgid ""
+"If using autohide, the dock will appear for a short time when triggering the"
+" shortcut."
+msgstr "자동 숨김을 사용하는 경우, 단축키를 트리거할 때 Dock이 잠시 나타납니다."
+
+#: Settings.ui:2958
+msgid "Shortcut for the options above"
+msgstr "위 옵션의 단축키"
+
+#: Settings.ui:2970
+msgid "Syntax: <Shift>, <Ctrl>, <Alt>, <Super>"
+msgstr "문법: <Shift>, <Ctrl>, <Alt>, <Super>"
+
+#: Settings.ui:3017 Settings.ui:3316
+msgid "Hide timeout (s)"
+msgstr "숨김 타임아웃 (초)"
+
+#: Settings.ui:3075
+msgid "Show the dock by mouse hover on the screen edge."
+msgstr "화면 가장자리에 마우스를 올려 Dock을 표시합니다."
+
+#: Settings.ui:3092
+msgid "Autohide"
+msgstr "자동 숨김"
+
+#: Settings.ui:3113
+msgid "Push to show: require pressure to show the dock"
+msgstr "눌러서 표시: Dock을 표시하려면 압력이 필요합니다"
+
+#: Settings.ui:3124
+msgid "Enable in fullscreen mode"
+msgstr "전체화면 모드에서 허용"
+
+#: Settings.ui:3136
+msgid "Show dock for urgent notifications"
+msgstr "긴급 알림을 위해 Dock 표시"
+
+#: Settings.ui:3165
+msgid "Show the dock when it doesn't obstruct application windows."
+msgstr "응용 프로그램 창이 가려지지 않을 때 Dock을 표시합니다."
+
+#: Settings.ui:3182
+msgid "Dodge windows"
+msgstr "창을 피합니다"
+
+#: Settings.ui:3207
+msgid "All windows"
+msgstr "모든 창"
+
+#: Settings.ui:3215
+msgid "Only focused application's windows"
+msgstr "주된 응용 프로그램 창만"
+
+#: Settings.ui:3222
+msgid "Only maximized windows"
+msgstr "최대화된 창만"
+
+#: Settings.ui:3229
+msgid "Always on top"
+msgstr "항상 위에"
+
+#: Settings.ui:3272
+msgid "Animation duration (s)"
+msgstr "애니메이션 지속 시간 (초)"
+
+#: Settings.ui:3328
+msgid "Show timeout (s)"
+msgstr "타임아웃 표시 (초)"
+
+#: Settings.ui:3340
+msgid "Pressure threshold"
+msgstr "압력 임계값"
+
+#~ msgid "Remove from Favorites"
+#~ msgstr "즐겨찾기에서 제거"
+
+#~ msgid "Add to Favorites"
+#~ msgstr "즐겨찾기에 추가"
+
+#~ msgid "Show open windows' previews"
+#~ msgstr "열린 창의 미리보기 표시"
